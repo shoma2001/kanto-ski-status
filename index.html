@@ -1,0 +1,5342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>関東圏発 スキー場オープン状況まとめ（115ゲレンデ）</title>
+  <meta name="description" content="東京・新宿・上野・大宮・横浜など関東圏発のバスツアー・新幹線ツアーや車で行きやすい11県115スキー場のオープン状況・積雪量・コース開放・滑走満足度目安をまとめて比較できる非公式まとめサイトです。" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon.png" />
+  <meta property="og:title" content="関東圏発 スキー場オープン状況まとめ（115ゲレンデ）" />
+  <meta property="og:description" content="関東圏発ツアーや車で行きやすい11県115ゲレンデのオープン状況・積雪量・コース開放・滑走満足度目安を一覧比較。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="関東圏発 スキー場オープン状況まとめ" />
+  <meta property="og:url" content="https://shoma2001.github.io/kanto-ski-status/" />
+  <meta property="og:image" content="https://shoma2001.github.io/kanto-ski-status/ogp.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="関東圏発 スキー場オープン状況まとめ（115ゲレンデ）" />
+  <meta name="twitter:description" content="関東圏発ツアーや車で行きやすい11県115ゲレンデのオープン状況・積雪量・コース開放・滑走満足度目安を一覧比較。" />
+  <meta name="twitter:image" content="https://shoma2001.github.io/kanto-ski-status/ogp.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --surface-soft: #f4f7fb;
+      --border: #dce3ec;
+      --border-strong: #c3d0df;
+      --text: #0f1e33;
+      --text-muted: #52657d;
+      --text-light: #6e8199;
+      --primary: #0b6bcb;
+      --primary-dark: #07529e;
+      --primary-soft: #edf5ff;
+      --accent-teal: #0b6bcb;
+
+      --fav-bg: #fffbeb;
+      --fav-border: #eab308;
+      --fav-text: #92400e;
+      --fav-star: #d97706;
+
+      --status-full-bg: #f0fdf4;
+      --status-full-text: #15803d;
+      --status-full-border: #bbf7d0;
+
+      --status-partial-bg: #f0f8ff;
+      --status-partial-text: #0369a1;
+      --status-partial-border: #bae6fd;
+
+      --status-prep-bg: #f8fafc;
+      --status-prep-text: #64748b;
+      --status-prep-border: #cbd5e1;
+
+      --tour-neutral-bg: #f8fafc;
+      --tour-neutral-text: #1e3a5f;
+      --tour-neutral-border: #d5dfe9;
+
+      --radius-lg: 8px;
+      --radius-md: 6px;
+      --radius-sm: 4px;
+      --shadow-sm: none;
+      --shadow-md: 0 4px 14px rgba(15, 30, 51, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .ui-icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: -0.15em;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ui-icon-sm {
+      width: 13px;
+      height: 13px;
+    }
+
+    .ui-icon-star-filled {
+      fill: currentColor;
+      color: var(--fav-star);
+    }
+
+    .num-tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Header: Flat Media-Style White Header */
+    .hero {
+      background: #ffffff;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 16px 20px;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .hero-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 8px;
+    }
+
+    .hero-brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+
+    .hero-home-trigger {
+      cursor: pointer;
+      border-radius: var(--radius-md);
+      transition: opacity 0.14s ease;
+    }
+
+    .hero-home-trigger:hover {
+      opacity: 0.85;
+    }
+
+    .hero-home-trigger:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 4px;
+    }
+
+    .hero-title-stack {
+      min-width: 0;
+    }
+
+    .eyebrow {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--text-light);
+      margin-bottom: 2px;
+    }
+
+    .updated-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      font-weight: 500;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      color: var(--text-muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .hero-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-lg);
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.22rem, 2.5vw, 1.56rem);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .hero-desc {
+      margin: 0 0 16px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      max-width: 860px;
+      line-height: 1.6;
+    }
+
+    /* Summary Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+      font: inherit;
+    }
+
+    .summary-card:hover {
+      background: var(--surface-soft);
+      border-color: var(--border-strong);
+    }
+
+    .summary-card.is-active {
+      background: var(--primary-soft);
+      color: var(--text);
+      border-color: var(--primary);
+    }
+
+    .summary-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+      font-weight: 500;
+    }
+
+    .summary-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .summary-dot-all { background: var(--primary); }
+    .summary-dot-full { background: var(--status-full-text); }
+    .summary-dot-partial { background: var(--status-partial-text); }
+    .summary-dot-prep { background: var(--status-prep-text); }
+
+    .summary-value {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      font-size: 1.48rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .summary-unit {
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* Main Content */
+    main {
+      padding: 20px 16px 48px;
+    }
+
+    /* Filter Panel */
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .filter-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Scene-Based One-Tap Presets */
+    .preset-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      padding: 9px 12px;
+      margin-bottom: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .preset-bar-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+      margin-right: 2px;
+    }
+
+    .preset-btn-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      flex: 1 1 auto;
+    }
+
+    .preset-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: var(--radius-sm);
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.3;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .preset-btn.is-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .preset-btn-reset {
+      background: var(--surface);
+      border-color: var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    .preset-btn-reset:hover {
+      background: #e9eef5;
+      border-color: #9fb0c4;
+      color: var(--text);
+    }
+
+    /* Share URL Button in Toolbar */
+    .share-url-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--primary-dark);
+      border-radius: var(--radius-sm);
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .share-url-btn:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .share-url-btn.is-copied {
+      background: #15803d;
+      border-color: #15803d;
+      color: #ffffff;
+    }
+
+    /* Change Badges (Diff Since Last Visit) */
+    .change-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .change-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.69rem;
+      font-weight: 700;
+      line-height: 1.25;
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .change-badge.is-change-open {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+      color: #15803d;
+    }
+
+    .change-badge.is-change-snow {
+      background: #edf5ff;
+      border-color: #bfdbfe;
+      color: #07529e;
+    }
+
+    .change-badge.is-change-courses {
+      background: #f0f8ff;
+      border-color: #bae6fd;
+      color: #0369a1;
+    }
+
+    .filter-group {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      align-items: start;
+      gap: 6px 12px;
+    }
+
+    .filter-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding-top: 5px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: var(--radius-sm);
+      padding: 5px 10px;
+      font-size: 0.81rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+      font-family: inherit;
+      line-height: 1.3;
+    }
+
+    .chip:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .chip-fav.active {
+      background: var(--fav-star);
+      border-color: var(--fav-star);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .result-info {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-count {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* View Mode Toggle */
+    .view-toggle {
+      display: inline-flex;
+      background: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .view-btn:hover {
+      color: var(--text);
+    }
+
+    .view-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .sort-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .sort-select {
+      font: inherit;
+      font-size: 0.82rem;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 5px 9px;
+      cursor: pointer;
+    }
+
+    .reset-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .reset-btn:hover {
+      background: #e9eef5;
+      color: var(--text);
+    }
+
+    /* Favorite Button */
+    .fav-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+      padding: 4px 9px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .fav-btn:hover {
+      border-color: var(--fav-border);
+      background: var(--fav-bg);
+      color: var(--fav-text);
+    }
+
+    .fav-btn.is-fav {
+      background: var(--fav-bg);
+      border-color: var(--fav-border);
+      color: var(--fav-text);
+    }
+
+    .fav-btn-compact {
+      padding: 5px 7px;
+      line-height: 1;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+    }
+
+    .cards-grid.is-hidden {
+      display: none;
+    }
+
+    .resort-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: border-color 0.14s ease;
+    }
+
+    .resort-card:hover {
+      border-color: #9fb5cc;
+    }
+
+    .resort-card.is-fav-card {
+      border-color: #eab308;
+    }
+
+    .card-header {
+      padding: 14px 16px 11px;
+      border-bottom: 1px solid #e9eff5;
+    }
+
+    .card-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .card-meta-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .area-tag {
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .status-full {
+      background: var(--status-full-bg);
+      color: var(--status-full-text);
+      border-color: var(--status-full-border);
+    }
+
+    .status-partial {
+      background: var(--status-partial-bg);
+      color: var(--status-partial-text);
+      border-color: var(--status-partial-border);
+    }
+
+    .status-prep {
+      background: var(--status-prep-bg);
+      color: var(--status-prep-text);
+      border-color: var(--status-prep-border);
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .resort-name {
+      margin: 0;
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .tour-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .tour-badge {
+      font-size: 0.71rem;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--tour-neutral-border);
+      background: var(--tour-neutral-bg);
+      color: var(--tour-neutral-text);
+    }
+
+    /* Card Body */
+    .card-body {
+      padding: 13px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      flex: 1;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .metric-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      min-width: 0;
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--text-light);
+      margin-bottom: 2px;
+    }
+
+    .metric-value {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.25;
+      word-break: break-word;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric-value.is-unconfirmed {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-light);
+    }
+
+    /* Course Progress Gauge */
+    .course-gauge-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 10px;
+    }
+
+    .course-gauge-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 0.76rem;
+    }
+
+    .course-gauge-title {
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .course-gauge-ratio {
+      font-weight: 800;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .course-gauge-ratio.is-muted {
+      color: var(--text-light);
+      font-weight: 700;
+    }
+
+    .gauge-track {
+      position: relative;
+      width: 100%;
+      height: 7px;
+      background: #e6ecf3;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .gauge-fill-range {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      background: #93c5fd;
+      border-radius: 3px;
+    }
+
+    .gauge-fill {
+      position: relative;
+      height: 100%;
+      border-radius: 3px;
+      background: var(--primary);
+      transition: width 0.25s ease;
+    }
+
+    .gauge-fill.is-sat-high {
+      background: #15803d;
+    }
+
+    .gauge-fill.is-sat-mid {
+      background: #0b6bcb;
+    }
+
+    .gauge-fill.is-sat-low {
+      background: #64748b;
+    }
+
+    .gauge-fill.is-sat-prep,
+    .gauge-fill.is-zero {
+      background: #cbd5e1;
+    }
+
+    .gauge-fill.is-full {
+      background: #15803d;
+    }
+
+    .gauge-fill.is-indeterminate {
+      width: 100% !important;
+      background: #dbeafe;
+    }
+
+    .sat-score-val {
+      font-size: 0.92rem;
+      font-weight: 700;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sat-score-val.is-sat-high {
+      color: #15803d;
+    }
+
+    .sat-score-val.is-sat-mid {
+      color: #07529e;
+    }
+
+    .sat-score-val.is-sat-low {
+      color: #475569;
+    }
+
+    .sat-score-val.is-sat-prep,
+    .sat-score-val.is-sat-unknown {
+      color: #64748b;
+    }
+
+    .sat-meta-area {
+      margin-top: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .sat-breakdown {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      word-break: break-word;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sat-provisional {
+      font-size: 0.69rem;
+      color: var(--text-light);
+      line-height: 1.35;
+    }
+
+    .caution-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      align-self: flex-start;
+      margin-top: 2px;
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      background: #fff7ed;
+      color: #9a3412;
+      border: 1px solid #fed7aa;
+      font-size: 0.7rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .detail-list {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.83rem;
+    }
+
+    .detail-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 8px;
+      align-items: baseline;
+    }
+
+    .detail-row dt {
+      font-weight: 700;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+    }
+
+    .detail-row dd {
+      margin: 0;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .unconfirmed-pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .access-box {
+      background: #f8fbff;
+      border: 1px solid #e1ecf8;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .access-heading {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 0 0 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .access-items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.8rem;
+      color: var(--text);
+    }
+
+    .access-items li {
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 6px;
+      align-items: baseline;
+    }
+
+    .access-mode {
+      font-weight: 700;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+    }
+
+    /* Card Footer */
+    .card-footer {
+      padding: 12px 18px 16px;
+      margin-top: auto;
+      border-top: 1px solid #edf2f8;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: #fbfdff;
+    }
+
+    .card-footer-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      color: var(--text-light);
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .official-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+      white-space: nowrap;
+      flex: 1 1 auto;
+    }
+
+    .official-link:hover {
+      background: var(--primary-dark);
+    }
+
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      background: var(--surface);
+      color: var(--primary-dark);
+      border: 1px solid #93c5fd;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+      flex: 1 1 auto;
+    }
+
+    .map-link:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .map-unavailable {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-light);
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      flex: 1 1 auto;
+    }
+
+    /* Weather Summary & 7-Day Strip */
+    .weather-summary-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      color: var(--text);
+      line-height: 1.4;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .weather-summary-label {
+      font-weight: 500;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .weather-summary-main {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 7px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .weather-cond-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .weather-snow-val {
+      color: #0369a1;
+      font-weight: 700;
+    }
+
+    .weather-yest-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: #0369a1;
+      background: #edf5ff;
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius-sm);
+      padding: 1px 6px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .table-weather-inline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 6px;
+      margin-top: 4px;
+      font-size: 0.71rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .table-weather-inline strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .weather-forecast-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 10px;
+    }
+
+    .weather-forecast-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px 8px;
+      margin-bottom: 7px;
+    }
+
+    .weather-forecast-title {
+      margin: 0;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .weather-past-sum {
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: #0369a1;
+      background: #edf5ff;
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius-sm);
+      padding: 1px 6px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .weather-daily-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 3px;
+      scrollbar-width: thin;
+    }
+
+    .weather-day-chip {
+      flex: 0 0 auto;
+      min-width: 76px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 7px;
+      text-align: center;
+      font-size: 0.7rem;
+      line-height: 1.3;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .weather-day-chip.is-past {
+      background: #f8fafc;
+      border-color: #e2e8f0;
+      color: var(--text-muted);
+    }
+
+    .weather-day-chip.is-today {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .weather-day-tag {
+      font-size: 0.63rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+      color: var(--text-muted);
+      background: #edf2f7;
+    }
+
+    .weather-day-chip.is-today .weather-day-tag {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .weather-day-chip.is-past .weather-day-tag {
+      background: #e2e8f0;
+      color: #475569;
+    }
+
+    .weather-day-date {
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .weather-day-chip.is-past .weather-day-date {
+      color: var(--text-muted);
+    }
+
+    .weather-day-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .weather-day-temp {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .weather-day-snow {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 0.69rem;
+      font-weight: 500;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+
+    .weather-day-snow.has-snow {
+      color: #0369a1;
+      font-weight: 700;
+    }
+
+    .table-detail-weather {
+      margin-bottom: 10px;
+    }
+
+    .compare-weather-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .compare-weather-cell .weather-day-chip {
+      min-width: 68px;
+      padding: 5px 6px;
+    }
+
+    .card-departure-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      background: #f8fbff;
+      border: 1px solid #e1ecf8;
+      border-radius: var(--radius-sm);
+      padding: 7px 10px;
+      font-size: 0.76rem;
+    }
+
+    .card-details {
+      border: 1px solid #dce6f2;
+      border-radius: var(--radius-sm);
+      background: #fafcff;
+      overflow: hidden;
+    }
+
+    .card-details-summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: #f2f7fd;
+      user-select: none;
+      transition: background-color 0.15s ease;
+    }
+
+    .card-details-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .card-details-summary:hover {
+      background: #e6f0fc;
+    }
+
+    .card-details-summary::after {
+      content: "▼";
+      font-size: 0.68rem;
+      color: var(--primary);
+      transition: transform 0.18s ease;
+    }
+
+    .card-details[open] .card-details-summary {
+      border-bottom: 1px solid #dce6f2;
+    }
+
+    .card-details[open] .card-details-summary::after {
+      transform: rotate(180deg);
+    }
+
+    .card-details-body {
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Table View (Zero Horizontal Scroll Accordion + Sticky Header) */
+    .table-section {
+      display: none;
+    }
+
+    .table-section.is-visible {
+      display: block;
+    }
+
+    .table-scroll-hint {
+      display: none !important;
+    }
+
+    .table-wrapper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: visible;
+    }
+
+    .resorts-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.82rem;
+      table-layout: fixed;
+    }
+
+    .resorts-table .unconfirmed-pill {
+      white-space: normal;
+      line-height: 1.35;
+    }
+
+    .resorts-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #f4f8fc;
+      color: var(--text-muted);
+      font-weight: 800;
+      font-size: 0.75rem;
+      text-align: left;
+      padding: 11px 8px;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+      box-shadow: 0 1px 0 var(--border-strong);
+    }
+
+    .resorts-table thead th:first-child {
+      border-top-left-radius: var(--radius-lg);
+    }
+
+    .resorts-table thead th:last-child {
+      border-top-right-radius: var(--radius-lg);
+    }
+
+    .resorts-table .col-fav { width: 44px; text-align: center; }
+    .resorts-table .col-cmp { width: 48px; text-align: center; }
+    .resorts-table .col-name { width: 24%; }
+    .resorts-table .col-status { width: 10%; }
+    .resorts-table .col-snow { width: 11%; }
+    .resorts-table .col-sat { width: 22%; }
+    .resorts-table .col-dep { width: 15%; }
+    .resorts-table .col-detail { width: 84px; text-align: center; }
+
+    .resorts-table tbody tr.table-summary-row {
+      cursor: pointer;
+      transition: background-color 0.14s ease;
+    }
+
+    .resorts-table tbody tr.table-summary-row td {
+      padding: 11px 8px;
+      border-bottom: 1px solid #edf2f8;
+      vertical-align: top;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .resorts-table tbody tr.table-summary-row.is-expanded td {
+      border-bottom-color: #dce6f2;
+      background: #f5faff;
+    }
+
+    .resorts-table tbody tr.table-summary-row:hover td {
+      background: #f8fbff;
+    }
+
+    .resorts-table tbody tr.is-fav-row td {
+      background: #fffdf5;
+    }
+
+    .resorts-table tbody tr.is-compare-row td {
+      background: #f2f8ff;
+    }
+
+    .resorts-table tbody td.td-snow {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .resorts-table tbody td.td-fav,
+    .resorts-table tbody td.td-cmp,
+    .resorts-table tbody td.td-detail {
+      text-align: center;
+    }
+
+    .table-detail-toggle-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--primary-dark);
+      border-radius: var(--radius-sm);
+      padding: 4px 9px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .table-detail-toggle-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .table-detail-toggle-btn.is-open {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .resorts-table tbody tr.table-detail-row td {
+      padding: 0;
+      border-bottom: 1px solid #dce6f2;
+      background: #f8fbff;
+    }
+
+    .table-detail-panel {
+      padding: 14px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .table-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 18px;
+      align-items: start;
+    }
+
+    .table-detail-block {
+      background: var(--surface);
+      border: 1px solid #e1ecf8;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .table-detail-heading {
+      margin: 0 0 7px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .table-detail-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 0.79rem;
+      margin-bottom: 8px;
+      padding-bottom: 7px;
+      border-bottom: 1px dashed #dce6f2;
+    }
+
+    .table-detail-spec-label {
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .table-detail-note {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .table-detail-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed #d5e2f0;
+    }
+
+    .table-detail-primary-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .table-detail-primary-links .official-link,
+    .table-detail-primary-links .map-link,
+    .table-detail-primary-links .map-unavailable {
+      flex: none;
+      padding: 6px 12px;
+      font-size: 0.76rem;
+    }
+
+    .table-resort-name {
+      font-weight: 800;
+      font-size: 0.86rem;
+      margin-bottom: 4px;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .table-sub-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .table-gauge-cell {
+      min-width: 0;
+    }
+
+    .table-gauge-text {
+      font-weight: 700;
+      font-size: 0.79rem;
+      margin-bottom: 5px;
+    }
+
+    .table-gauge-sub {
+      font-size: 0.71rem;
+      color: var(--text-light);
+      margin-top: 3px;
+    }
+
+    .table-access-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.77rem;
+    }
+
+    /* Empty State */
+    .empty-state {
+      display: none;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .empty-state.visible {
+      display: block;
+    }
+
+    .empty-state h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+
+    .empty-state p {
+      margin: 0 0 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .empty-reset-btn {
+      appearance: none;
+      border: none;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      padding: 9px 18px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .empty-reset-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Data Loading / Error Banner */
+    .data-status-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .data-status-banner[hidden] {
+      display: none;
+    }
+
+    .data-loading-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .data-spinner {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2.5px solid #cbd5e1;
+      border-top-color: var(--primary);
+      animation: dataSpin 0.8s linear infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes dataSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    .data-status-banner.is-error {
+      border-color: #fca5a5;
+      background: #fff8f8;
+    }
+
+    .data-error-title {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #991b1b;
+    }
+
+    .data-error-desc {
+      margin: 0 auto 14px;
+      max-width: 640px;
+      font-size: 0.84rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .data-retry-btn {
+      appearance: none;
+      border: none;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      padding: 8px 18px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .data-retry-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Notes Footer */
+    .page-notes {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    .page-notes h2 {
+      margin: 0 0 8px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .page-notes ul {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Search Input */
+    .search-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      display: inline-flex;
+      align-items: center;
+      color: var(--text-light);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      font: inherit;
+      font-size: 0.85rem;
+      color: var(--text);
+      background: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 7px 34px 7px 34px;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: var(--surface);
+      box-shadow: 0 0 0 2px rgba(11, 107, 203, 0.14);
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 8px;
+      appearance: none;
+      border: none;
+      background: #e2e8f0;
+      color: var(--text-muted);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 0.78rem;
+      font-weight: 800;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear-btn.is-visible {
+      display: inline-flex;
+    }
+
+    .search-clear-btn:hover {
+      background: #cbd5e1;
+      color: var(--text);
+    }
+
+    /* Quick & Departure Chips */
+    .chip-quick {
+      border-color: var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .chip-quick:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .chip-quick.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .chip-unconfirmed-dep {
+      border-style: dashed;
+      color: var(--text-muted);
+    }
+
+    .chip-unconfirmed-dep.active {
+      border-style: solid;
+      background: #475569;
+      border-color: #475569;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    /* Hide Prep Toggle Switch */
+    .toolbar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+    }
+
+    .toggle-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 4px 10px 4px 8px;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .toggle-switch:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .toggle-switch input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+    }
+
+    .toggle-slider {
+      position: relative;
+      width: 34px;
+      height: 20px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      transition: background-color 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .toggle-slider::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+      transition: transform 0.18s ease;
+    }
+
+    .toggle-switch input:checked + .toggle-slider {
+      background: var(--primary);
+    }
+
+    .toggle-switch input:checked + .toggle-slider::after {
+      transform: translateX(14px);
+    }
+
+    .toggle-switch input:focus-visible + .toggle-slider {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    /* Departure Badges inside Cards & Table */
+    .departure-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 8px;
+      padding-bottom: 7px;
+      border-bottom: 1px dashed #d7e5f5;
+      font-size: 0.76rem;
+    }
+
+    .departure-row-label {
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 2px;
+    }
+
+    .dep-pill-list {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .dep-pill {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 500;
+      color: #1e3a5f;
+      background: var(--surface);
+      border: 1px solid #cbd7e5;
+      padding: 1px 6px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+    }
+
+    .table-dep-cell {
+      min-width: 0;
+    }
+
+    /* Compare Button & Highlight */
+    .card-action-btns {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .compare-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+      padding: 4px 9px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .compare-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .compare-btn.is-compared {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .compare-btn-compact {
+      padding: 5px 7px;
+      line-height: 1;
+    }
+
+    .resort-card.is-compare-card {
+      border-color: var(--primary);
+    }
+
+    .resorts-table tbody tr.is-compare-row {
+      background: #f2f8ff;
+    }
+
+    /* Floating Compare Bar */
+    body.has-compare-bar .site-footer {
+      padding-bottom: calc(var(--compare-bar-h, 110px) + 32px);
+    }
+
+    /* Site Footer */
+    .site-footer {
+      background: #eaf1f8;
+      border-top: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      padding: 24px 16px 32px;
+      margin-top: 8px;
+      font-size: 0.82rem;
+    }
+
+    .site-footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #d2dfec;
+    }
+
+    .footer-brand {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .footer-updated {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .footer-updated strong {
+      color: var(--text);
+    }
+
+    .footer-feedback-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .footer-feedback-text {
+      flex: 1 1 260px;
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .footer-feedback-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .footer-feedback-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      background: var(--primary);
+      color: #ffffff;
+      border: 1px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 7px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .footer-feedback-btn:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+    }
+
+    .footer-feedback-btn.is-pending {
+      background: var(--surface-soft);
+      color: var(--primary-dark);
+      border-color: #93c5fd;
+    }
+
+    .footer-feedback-btn.is-pending:hover {
+      background: #e8f3ff;
+    }
+
+    .footer-feedback-note {
+      margin: 0;
+      font-size: 0.74rem;
+      color: var(--text-light);
+      line-height: 1.4;
+      text-align: right;
+    }
+
+    .footer-feedback-note.is-emphasized {
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .footer-disclaimer {
+      margin: 0;
+      font-size: 0.78rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .footer-disclaimer strong {
+      color: var(--text);
+    }
+
+    /* Back to Top Floating Button */
+    .back-to-top-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      z-index: 880;
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid var(--border-strong);
+      background: #0f1e33;
+      color: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 8px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(15, 30, 51, 0.18);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease, bottom 0.2s ease, background-color 0.14s ease;
+    }
+
+    .back-to-top-btn:hover {
+      background: var(--primary);
+    }
+
+    .back-to-top-btn.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    body.has-compare-bar .back-to-top-btn {
+      bottom: calc(var(--compare-bar-h, 92px) + 14px);
+    }
+
+    .compare-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 900;
+      background: rgba(16, 35, 60, 0.96);
+      color: #ffffff;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.28);
+      padding: 12px 16px;
+      display: none;
+    }
+
+    .compare-bar.is-visible {
+      display: block;
+    }
+
+    .compare-bar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 14px;
+    }
+
+    .compare-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .compare-bar-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .compare-limit-msg {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #fde047;
+      display: none;
+    }
+
+    .compare-limit-msg.is-visible {
+      display: inline;
+    }
+
+    .compare-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .compare-selected-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      padding: 3px 7px 3px 9px;
+      font-size: 0.76rem;
+      font-weight: 500;
+      max-width: 210px;
+    }
+
+    .compare-selected-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .compare-chip-remove {
+      appearance: none;
+      border: none;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      font-size: 0.74rem;
+      font-weight: 800;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .compare-chip-remove:hover {
+      background: rgba(255, 255, 255, 0.35);
+    }
+
+    .compare-bar-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .compare-clear-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: transparent;
+      color: #e2e8f0;
+      border-radius: var(--radius-sm);
+      padding: 7px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .compare-clear-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .compare-open-btn {
+      appearance: none;
+      border: none;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      padding: 7px 15px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.14s ease;
+    }
+
+    .compare-open-btn:hover:not(:disabled) {
+      background: var(--primary-dark);
+    }
+
+    .compare-open-btn:disabled {
+      background: #64748b;
+      color: #cbd5e1;
+      cursor: not-allowed;
+    }
+
+    /* Comparison Modal */
+    .compare-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .compare-modal-overlay.is-open {
+      display: flex;
+    }
+
+    .compare-modal {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.35);
+      width: 100%;
+      max-width: 1140px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .compare-modal-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 12px;
+      padding: 14px 18px;
+      background: #f4f8fc;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .compare-modal-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .compare-modal-header-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .compare-copy-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border-radius: var(--radius-sm);
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.14s ease, color 0.14s ease;
+      white-space: nowrap;
+    }
+
+    .compare-copy-btn:hover {
+      background: #dbeafe;
+      color: var(--primary-dark);
+    }
+
+    .compare-copy-btn.is-copied {
+      background: #15803d;
+      border-color: #15803d;
+      color: #ffffff;
+    }
+
+    .compare-modal-close {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: var(--radius-sm);
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .compare-modal-close:hover {
+      background: #e9eff6;
+    }
+
+    /* Subtle External Check Links (Weather / Livecam / Maps) */
+    .utility-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .utility-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: #f3f7fb;
+      border: 1px solid #d5e2f0;
+      border-radius: 6px;
+      padding: 4px 8px;
+      line-height: 1.3;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .utility-link:hover {
+      background: #e6f2ff;
+      border-color: #93c5fd;
+      color: var(--primary-dark);
+    }
+
+    .compare-links-col .utility-links {
+      margin-top: 4px;
+      padding-top: 6px;
+      border-top: 1px dashed #dce5f0;
+    }
+
+    .compare-modal-body {
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 0;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #e6edf5;
+      border-right: 1px solid #edf2f8;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .compare-table tr:last-child th,
+    .compare-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .compare-table tbody th {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: #f8fafd;
+      color: var(--text-muted);
+      font-weight: 800;
+      font-size: 0.78rem;
+      width: 122px;
+      min-width: 112px;
+      white-space: nowrap;
+      border-right: 1px solid var(--border-strong);
+    }
+
+    .compare-table td {
+      min-width: 220px;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .compare-col-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .compare-col-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .compare-col-name {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .compare-remove-inline {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .compare-remove-inline:hover {
+      background: #fee2e2;
+      border-color: #fca5a5;
+      color: #991b1b;
+    }
+
+    .compare-links-col {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .compare-links-col .official-link,
+    .compare-links-col .map-link,
+    .compare-links-col .map-unavailable {
+      width: 100%;
+      flex: none;
+      padding: 6px 10px;
+      font-size: 0.76rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        padding: 16px 14px 18px;
+      }
+
+      .hero-brand-group {
+        gap: 10px;
+      }
+
+      .hero-logo {
+        width: 36px;
+        height: 36px;
+        border-radius: var(--radius-md);
+      }
+
+      .preset-bar {
+        padding: 10px;
+      }
+
+      .preset-btn {
+        font-size: 0.78rem;
+        padding: 5px 11px;
+      }
+
+      .footer-feedback-actions {
+        width: 100%;
+        align-items: flex-start;
+      }
+
+      .footer-feedback-note {
+        text-align: left;
+      }
+
+      .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      main {
+        padding: 16px 12px 36px;
+      }
+
+      .filter-panel {
+        padding: 14px;
+      }
+
+      .filter-group {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+
+      .filter-title {
+        padding-top: 0;
+      }
+
+      .toolbar-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .detail-row {
+        grid-template-columns: 80px 1fr;
+      }
+
+      .access-items li {
+        grid-template-columns: 72px 1fr;
+      }
+
+      /* Mobile Table View -> Compact Stacked Accordion List (Zero Horizontal Scroll) */
+      .table-wrapper {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .resorts-table,
+      .resorts-table tbody {
+        display: block;
+        width: 100%;
+        table-layout: auto;
+      }
+
+      .resorts-table thead {
+        display: none;
+      }
+
+      .resorts-table tbody tr.table-summary-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 12px;
+        margin-bottom: 10px;
+      }
+
+      .resorts-table tbody tr.table-summary-row.is-fav-row {
+        border-color: #eab308;
+        background: #fffdf5;
+      }
+
+      .resorts-table tbody tr.table-summary-row.is-compare-row {
+        border-color: var(--primary);
+        background: #f2f8ff;
+      }
+
+      .resorts-table tbody tr.table-summary-row.is-expanded {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+        margin-bottom: 0;
+        border-bottom-color: #dce6f2;
+      }
+
+      .resorts-table tbody tr.table-summary-row td {
+        display: block;
+        padding: 0;
+        border-bottom: none;
+        background: transparent !important;
+        text-align: left;
+      }
+
+      .resorts-table tbody td.td-name {
+        order: 1;
+        flex: 1 1 100%;
+      }
+
+      .resorts-table tbody td.td-status {
+        order: 2;
+      }
+
+      .resorts-table tbody td.td-snow {
+        order: 3;
+        font-size: 0.78rem;
+        font-weight: 700;
+      }
+
+      .resorts-table tbody td.td-snow::before {
+        content: "積雪：";
+        font-weight: 700;
+        color: var(--text-muted);
+      }
+
+      .resorts-table tbody td.td-fav {
+        order: 4;
+        margin-left: auto;
+      }
+
+      .resorts-table tbody td.td-cmp {
+        order: 5;
+      }
+
+      .resorts-table tbody td.td-sat {
+        order: 6;
+        flex: 1 1 100%;
+        padding-top: 6px;
+        border-top: 1px dashed #e2eaf3;
+      }
+
+      .resorts-table tbody td.td-dep {
+        order: 7;
+        flex: 1 1 auto;
+        font-size: 0.75rem;
+      }
+
+      .resorts-table tbody td.td-dep::before {
+        content: "出発地：";
+        font-weight: 700;
+        color: var(--text-muted);
+        margin-right: 4px;
+      }
+
+      .resorts-table tbody td.td-detail {
+        order: 8;
+        margin-left: auto;
+      }
+
+      .resorts-table tbody tr.table-detail-row {
+        display: block;
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-top: none;
+        border-radius: 0 0 var(--radius-md) var(--radius-md);
+        margin-bottom: 10px;
+      }
+
+      .resorts-table tbody tr.table-detail-row td {
+        display: block;
+        padding: 0;
+        border-bottom: none;
+        background: transparent;
+      }
+
+      .table-detail-panel {
+        padding: 12px;
+      }
+
+      .table-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      /* Compact Mobile Compare Bar */
+      body.has-compare-bar .site-footer {
+        padding-bottom: calc(var(--compare-bar-h, 130px) + 36px);
+      }
+
+      .compare-bar {
+        padding: 8px 12px 10px;
+      }
+
+      .compare-bar-inner {
+        gap: 6px 10px;
+      }
+
+      .compare-bar-left {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+      }
+
+      .compare-chips {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+        padding-bottom: 2px;
+        scrollbar-width: none;
+      }
+
+      .compare-chips::-webkit-scrollbar {
+        display: none;
+      }
+
+      .compare-selected-chip {
+        flex: 0 0 auto;
+        max-width: 165px;
+        font-size: 0.73rem;
+        padding: 2px 6px 2px 9px;
+      }
+
+      .compare-bar-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .compare-open-btn {
+        flex: 1 1 auto;
+        padding: 7px 12px;
+        font-size: 0.8rem;
+      }
+
+      .compare-clear-btn {
+        padding: 6px 10px;
+        font-size: 0.76rem;
+      }
+
+      .back-to-top-btn {
+        right: 12px;
+        bottom: 14px;
+        padding: 8px 12px;
+        font-size: 0.76rem;
+      }
+
+      .compare-modal-overlay {
+        padding: 8px;
+      }
+
+      .compare-modal {
+        max-height: 92vh;
+      }
+
+      .compare-table tbody th {
+        width: 92px;
+        min-width: 88px;
+        padding: 10px 8px;
+        font-size: 0.73rem;
+        white-space: normal;
+      }
+
+      .compare-table td {
+        min-width: 190px;
+        padding: 10px 10px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .metrics-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .card-links {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .official-link,
+      .map-link,
+      .map-unavailable {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-header-bar">
+        <div class="hero-brand-group hero-home-trigger" id="hero-home-trigger" role="button" tabindex="0" aria-label="ホーム（初期状態）へ戻る" title="クリックで初期状態に戻す">
+          <img src="./favicon.svg" alt="関東圏発 スキー場オープン状況まとめ ロゴ" class="hero-logo" width="40" height="40" />
+          <div class="hero-title-stack">
+            <span class="eyebrow">関東甲信越・東北・東海（静岡）／関東圏発ツアー対応</span>
+            <h1>関東圏から行きやすいスキー場 オープン状況一覧</h1>
+          </div>
+        </div>
+        <span class="updated-badge" id="global-updated-at">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="global-updated-at-text">最終確認：読み込み中…</span>
+        </span>
+      </div>
+      <p class="hero-desc">
+        東京・新宿・上野・大宮・横浜など関東圏発のバスツアーや新幹線ツアー、車で行きやすい11県115ゲレンデ（長野41・新潟24・群馬17・福島12・岩手7・山形4・山梨3・栃木2・宮城2・秋田2・静岡1）の滑走状況・積雪・アクセスをまとめて確認できます。公式サイト等で確認できない項目は推測せず「未発表／公式要確認」と表記しています。
+      </p>
+
+      <div class="summary-grid" role="group" aria-label="営業状況サマリー">
+        <button type="button" class="summary-card is-active" data-summary-status="all">
+          <span class="summary-label"><span class="summary-dot summary-dot-all" aria-hidden="true"></span>掲載ゲレンデ合計</span>
+          <span class="summary-value"><span id="sum-all">115</span><span class="summary-unit">ヶ所</span></span>
+        </button>
+        <button type="button" class="summary-card" data-summary-status="full">
+          <span class="summary-label"><span class="summary-dot summary-dot-full" aria-hidden="true"></span>全面滑走可</span>
+          <span class="summary-value"><span id="sum-full">0</span><span class="summary-unit">ヶ所</span></span>
+        </button>
+        <button type="button" class="summary-card" data-summary-status="partial">
+          <span class="summary-label"><span class="summary-dot summary-dot-partial" aria-hidden="true"></span>一部滑走可</span>
+          <span class="summary-value"><span id="sum-partial">0</span><span class="summary-unit">ヶ所</span></span>
+        </button>
+        <button type="button" class="summary-card" data-summary-status="prep">
+          <span class="summary-label"><span class="summary-dot summary-dot-prep" aria-hidden="true"></span>準備中（滑走不可）</span>
+          <span class="summary-value"><span id="sum-prep">0</span><span class="summary-unit">ヶ所</span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="filter-panel" aria-label="絞り込み条件">
+        <div class="preset-bar" role="group" aria-label="シーン別ワンタップおすすめ">
+          <span class="preset-bar-label">ワンタップおすすめ</span>
+          <div class="preset-btn-list" id="filter-presets">
+            <button type="button" class="preset-btn" data-preset="nocar-daytrip" aria-pressed="false">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="14" rx="2"/><path d="M4 11h16M8 18v2M16 18v2M8 14h.01M16 14h.01"/></svg>
+              <span>車なし・日帰り</span>
+            </button>
+            <button type="button" class="preset-btn" data-preset="snow-priority" aria-pressed="false">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.93 7l14.14 10M19.07 7L4.93 17M10 4l2 2 2-2M10 20l2-2 2 2"/></svg>
+              <span>雪質・積雪重視</span>
+            </button>
+            <button type="button" class="preset-btn" data-preset="courses-3plus" aria-pressed="false">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+              <span>手堅く3コース以上</span>
+            </button>
+            <button type="button" class="preset-btn preset-btn-reset" data-preset="reset">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <span>リセット</span>
+            </button>
+          </div>
+        </div>
+        <div class="filter-rows">
+          <div class="filter-group">
+            <div class="filter-title">キーワード検索</div>
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </span>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="スキー場名・エリア・滑走メモ・アクセス・出発地で検索（スペース区切りAND）"
+                autocomplete="off"
+                aria-label="キーワード検索"
+              />
+              <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="検索キーワードをクリア">×</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">目的別クイック</div>
+            <div class="chip-list" id="filter-quick">
+              <button type="button" class="chip chip-quick" data-quick="snow50" aria-pressed="false">
+                <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.93 7l14.14 10M19.07 7L4.93 17"/></svg>
+                <span>積雪50cm以上</span>
+              </button>
+              <button type="button" class="chip chip-quick" data-quick="courses3" aria-pressed="false">
+                <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 10 6l5 8 3-4 2 8z"/></svg>
+                <span>開放3コース以上</span>
+              </button>
+              <button type="button" class="chip chip-quick" data-quick="daytrip" aria-pressed="false">
+                <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <span>日帰り圏（新潟・群馬・山梨・栃木・静岡・軽井沢など）</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">エリア</div>
+            <div class="chip-list" id="filter-area">
+              <button type="button" class="chip active" data-value="all">すべて</button>
+              <button type="button" class="chip" data-value="新潟">新潟（湯沢・南魚沼・妙高・上越・魚沼）</button>
+              <button type="button" class="chip" data-value="群馬">群馬（みなかみ・沼田・片品・草津・万座）</button>
+              <button type="button" class="chip" data-value="長野">長野（白馬・志賀・野沢・軽井沢・菅平・八ヶ岳・木曽など）</button>
+              <button type="button" class="chip" data-value="山梨">山梨</button>
+              <button type="button" class="chip" data-value="栃木">栃木</button>
+              <button type="button" class="chip" data-value="福島">福島（猪苗代・裏磐梯・会津など）</button>
+              <button type="button" class="chip" data-value="静岡">静岡</button>
+              <button type="button" class="chip" data-value="山形">山形（蔵王・天元台など）</button>
+              <button type="button" class="chip" data-value="岩手">岩手（安比・雫石・夏油・八幡平など）</button>
+              <button type="button" class="chip" data-value="宮城">宮城（宮城蔵王）</button>
+              <button type="button" class="chip" data-value="秋田">秋田（田沢湖・阿仁）</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">営業状況</div>
+            <div class="chip-list" id="filter-status">
+              <button type="button" class="chip active" data-value="all">すべて</button>
+              <button type="button" class="chip" data-value="full">全面滑走可</button>
+              <button type="button" class="chip" data-value="partial">一部滑走可</button>
+              <button type="button" class="chip" data-value="prep">準備中</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">アクセス・ツアー</div>
+            <div class="chip-list" id="filter-access">
+              <button type="button" class="chip active" data-value="all">すべて</button>
+              <button type="button" class="chip" data-value="bus">関東発バスツアー</button>
+              <button type="button" class="chip" data-value="shinkansen">新幹線（ツアー含む）</button>
+              <button type="button" class="chip" data-value="car">車</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">出発地</div>
+            <div class="chip-list" id="filter-departure">
+              <button type="button" class="chip active" data-value="all">すべて</button>
+              <button type="button" class="chip" data-value="新宿">新宿</button>
+              <button type="button" class="chip" data-value="東京">東京</button>
+              <button type="button" class="chip" data-value="上野">上野</button>
+              <button type="button" class="chip" data-value="池袋">池袋</button>
+              <button type="button" class="chip" data-value="大宮">大宮</button>
+              <button type="button" class="chip" data-value="横浜">横浜</button>
+              <button type="button" class="chip chip-unconfirmed-dep" data-value="include-unconfirmed">出発地未調査を含む</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">お気に入り</div>
+            <div class="chip-list" id="filter-favorites">
+              <button type="button" class="chip active" data-value="all">すべて表示</button>
+              <button type="button" class="chip chip-fav" data-value="fav" id="fav-filter-btn">
+                <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>お気に入りのみ（<span id="fav-count">0</span>）</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="toolbar-left">
+            <div class="result-info">
+              該当：<span class="result-count" id="result-count">67</span><span>件 / 全<span id="total-count">115</span>ヶ所</span>
+            </div>
+            <label class="toggle-switch" for="hide-prep-toggle">
+              <input type="checkbox" id="hide-prep-toggle" checked />
+              <span class="toggle-slider" aria-hidden="true"></span>
+              <span>準備中を隠す</span>
+            </label>
+          </div>
+          <div class="toolbar-actions">
+            <div class="view-toggle" role="group" aria-label="表示形式の切り替え">
+              <button type="button" class="view-btn active" id="view-card-btn" data-view="card" aria-pressed="true">カード</button>
+              <button type="button" class="view-btn" id="view-table-btn" data-view="table" aria-pressed="false">一覧表</button>
+            </div>
+            <label class="sort-label" for="sort-select">
+              並び替え
+              <select id="sort-select" class="sort-select">
+                <option value="default">エリア順</option>
+                <option value="satisfaction">滑走満足度が高い順</option>
+                <option value="status">滑走可能を優先</option>
+                <option value="snow">積雪量が多い順</option>
+                <option value="distance">滑走可能距離が長い順</option>
+                <option value="openCourses">開放コース数が多い順</option>
+                <option value="openRate">開放率（%）が高い順</option>
+              </select>
+            </label>
+            <button type="button" class="share-url-btn" id="copy-url-btn" aria-label="現在の絞り込み条件と比較選択のURLをコピー">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              <span class="btn-label">現在の条件URLをコピー</span>
+            </button>
+            <button type="button" class="reset-btn" id="reset-filters">条件をリセット</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="data-status-banner" id="data-status" role="status" aria-live="polite">
+        <div class="data-loading-row">
+          <span class="data-spinner" aria-hidden="true"></span>
+          <span>ゲレンデデータを読み込んでいます…</span>
+        </div>
+      </section>
+
+      <section class="cards-grid" id="cards-grid" aria-live="polite"></section>
+
+      <section class="table-section" id="table-section" aria-live="polite">
+        <div class="table-wrapper">
+          <table class="resorts-table">
+            <thead>
+              <tr>
+                <th class="col-fav" aria-label="お気に入り">
+                  <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </th>
+                <th class="col-cmp">比較</th>
+                <th class="col-name">スキー場・エリア</th>
+                <th class="col-status">営業状況</th>
+                <th class="col-snow">積雪量</th>
+                <th class="col-sat">滑走満足度目安</th>
+                <th class="col-dep">出発地</th>
+                <th class="col-detail">詳細</th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="empty-state" id="empty-state" aria-live="polite">
+        <h2 id="empty-title">条件に一致するスキー場がありません</h2>
+        <p id="empty-desc">絞り込み条件を少し広げるか、条件をリセットして再度ご確認ください。</p>
+        <button type="button" class="empty-reset-btn" id="empty-reset-btn">絞り込み条件をリセット</button>
+      </section>
+
+      <aside class="page-notes">
+        <h2>ご利用にあたっての注意事項</h2>
+        <ul>
+          <li>本ページの情報は <strong id="notes-updated-at">2026年12月26日 14:00時点</strong> の公式サイトおよび公開ゲレンデ情報をもとに作成しています。天候・降雪・強風等により当日中に変更される場合があります。</li>
+          <li>公式サイト等で明記が確認できなかった項目（コース幅・一部の滑走可能距離・降雪待ち中の積雪量など）は推測で記載せず、<strong>「未発表／公式要確認」</strong>としています。</li>
+          <li><strong>「滑走満足度目安ゲージ（0〜100点）」</strong>は、準備中を0点とし、滑走可能なゲレンデについて開放コース数（配点40）・開放率（配点20）・積雪量（配点25）・滑走距離/コース幅（配点15）のうち取得できた項目だけで100点満点に正規化して算出しています（未発表項目は分母から除外して暫定算出し、開放本数が未発表の一部開放ゲレンデは暫定上限で調整）。また、滑走範囲メモにブッシュ・小石・岩・雪薄・狭い・一部規制等の記載がある場合は自動判定で -5〜-10点 の軽微な補正を行い「路面注意」を表示しています。</li>
+          <li>お気に入り登録はお使いのブラウザ（localStorage）に自動保存されます。</li>
+          <li><strong>関東発バスツアー</strong>は主要旅行会社（オリオンツアー・トラベルイン・トラベルロード・バス市場など）で定番設定されているスキー場を対象としています。運行日・空席・発着時間は各社サイトでご確認ください。</li>
+          <li><strong>新幹線アクセス／新幹線ツアー</strong>は主に東京・上野・大宮駅発（新宿からはJR線で接続）が標準となります。駅からの無料送迎バスは事前予約制のスキー場もあるためご注意ください。</li>
+          <li><strong>出発地</strong>は、現時点のアクセス詳細テキストに具体的な発着地名（新宿・東京・上野・池袋・大宮・横浜）が明記されているもののみ反映しており、未記載のものは推測せず「出発地：未調査／旅行会社要確認」としています。</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" aria-label="サイト情報と免責事項">
+    <div class="container site-footer-inner">
+      <div class="footer-top-row">
+        <div class="footer-brand">関東圏発 スキー場オープン状況まとめ（11県・115ゲレンデ）</div>
+        <div class="footer-updated">最終確認日時：<strong id="footer-updated-at"></strong></div>
+      </div>
+
+      <div class="footer-feedback-box">
+        <p class="footer-feedback-text">
+          オープン情報・積雪量の修正連絡、ほしい機能のリクエスト、表示の不具合などのフィードバックを受け付けています。
+        </p>
+        <div class="footer-feedback-actions">
+          <a id="feedback-form-link" class="footer-feedback-btn" href="#feedback-form-note">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span>情報修正・機能リクエストを送る</span>
+          </a>
+          <p id="feedback-form-note" class="footer-feedback-note" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        <strong>免責事項：</strong>本サイトは個人運営の非公式まとめサイトです。掲載している滑走状況・積雪量・コース開放状況・ツアー出発地等は確認時点の情報であり、天候・降雪・運行状況等により変動するため、お出かけ前に必ず各スキー場・ツアー会社の公式サイトで最新情報をご確認ください。
+      </p>
+    </div>
+  </footer>
+
+  <div class="compare-bar" id="compare-bar" role="region" aria-label="選択中の横並び比較スキー場">
+    <div class="compare-bar-inner">
+      <div class="compare-bar-left">
+        <span class="compare-bar-title">横並び比較（<span id="compare-count">0</span> / 4ヶ所）</span>
+        <span class="compare-limit-msg" id="compare-limit-msg">※ 比較は最大4ヶ所まで選択できます</span>
+        <div class="compare-chips" id="compare-chips"></div>
+      </div>
+      <div class="compare-bar-actions">
+        <button type="button" class="compare-clear-btn" id="compare-clear-btn">クリア</button>
+        <button type="button" class="compare-open-btn" id="compare-open-btn" disabled>2ヶ所以上選択して比較</button>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top-btn" id="back-to-top-btn" aria-label="ページ上部へ戻る">
+    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+    <span>トップへ</span>
+  </button>
+
+  <div class="compare-modal-overlay" id="compare-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
+    <div class="compare-modal">
+      <div class="compare-modal-header" id="compare-modal-header">
+        <h2 class="compare-modal-title" id="compare-modal-title">スキー場 横並び比較</h2>
+        <div class="compare-modal-header-actions">
+          <button type="button" class="compare-copy-btn" id="compare-copy-btn" aria-label="比較内容をLINE用にコピー">比較をコピー</button>
+          <button type="button" class="compare-modal-close" id="compare-modal-close" aria-label="比較モーダルを閉じる">閉じる ×</button>
+        </div>
+      </div>
+      <div class="compare-modal-body" id="compare-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    let FETCHED_AT = "";
+    const FEEDBACK_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScf4jgx14Dk3x_az2qQ-ZeI935njIFa-NUusSRGD0dwBFbc0w/viewform";
+    const UNCONFIRMED = "未発表／公式要確認";
+    const FAVORITES_STORAGE_KEY = "tokyo_ski_resorts_favorites_v1";
+    const SNAPSHOT_STORAGE_KEY = "tokyo_ski_resorts_snapshot_v1";
+    const RESORTS_DATA_URL = "./resorts.json";
+
+    const STATUS_META = {
+      full: { label: "全面滑走可", className: "status-full", rank: 1 },
+      partial: { label: "一部滑走可", className: "status-partial", rank: 2 },
+      prep: { label: "準備中", className: "status-prep", rank: 3 }
+    };
+
+    let RESORTS = [];
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem(FAVORITES_STORAGE_KEY);
+        if (!raw) return new Set();
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) return new Set();
+        const validIds = new Set(RESORTS.map((r) => r.id));
+        return new Set(parsed.filter((id) => validIds.has(id)));
+      } catch (e) {
+        return new Set();
+      }
+    }
+
+    function saveFavorites(favSet) {
+      try {
+        localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify([...favSet]));
+      } catch (e) {
+        // Ignore storage quota or private mode errors
+      }
+    }
+
+    const DEPARTURE_UNCONFIRMED = "出発地：未調査／旅行会社要確認";
+    const DAYTRIP_PREFS = new Set(["新潟", "群馬", "山梨", "栃木", "静岡"]);
+    const NAGANO_DAYTRIP_KEYWORDS = ["軽井沢", "菅平", "佐久", "浅間", "白樺", "車山", "蓼科", "八ヶ岳"];
+    const MAX_COMPARE = 4;
+
+    function getDefaultViewMode() {
+      return window.innerWidth <= 768 ? "table" : "card";
+    }
+
+    const state = {
+      areas: new Set(),
+      statuses: new Set(),
+      accesses: new Set(),
+      departures: new Set(),
+      includeUnconfirmedDeparture: false,
+      quick: {
+        snow50: false,
+        courses3: false,
+        daytrip: false
+      },
+      hidePrep: true,
+      query: "",
+      favoritesOnly: false,
+      sort: "default",
+      view: getDefaultViewMode(),
+      viewExplicit: false,
+      activePreset: null,
+      favorites: new Set(),
+      compareIds: [],
+      compareLimitWarn: false,
+      expandedTableIds: new Set(),
+      expandedCardIds: new Set()
+    };
+
+    let RESORT_BY_ID = new Map();
+    let PREVIOUS_SNAPSHOT = null;
+    let RESORT_DIFFS = new Map();
+    let isDataLoaded = false;
+    let eventsBound = false;
+
+    function loadPreviousSnapshot() {
+      try {
+        const raw = localStorage.getItem(SNAPSHOT_STORAGE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object" || !parsed.items || typeof parsed.items !== "object") {
+          return null;
+        }
+        return parsed;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveCurrentSnapshot() {
+      if (!Array.isArray(RESORTS) || RESORTS.length === 0) return;
+      try {
+        const items = {};
+        for (const r of RESORTS) {
+          items[r.id] = {
+            status: r.status,
+            snowCm: typeof r.snowCm === "number" ? r.snowCm : -1,
+            openCourses: typeof r.openCourses === "number" ? r.openCourses : null
+          };
+        }
+        localStorage.setItem(SNAPSHOT_STORAGE_KEY, JSON.stringify({
+          checkedAt: FETCHED_AT,
+          savedAt: new Date().toISOString(),
+          items
+        }));
+      } catch (e) {
+        // Ignore storage quota or private mode errors
+      }
+    }
+
+    function computeResortDiffs(prevSnapshot) {
+      const diffMap = new Map();
+      if (!prevSnapshot || !prevSnapshot.items) return diffMap;
+      for (const r of RESORTS) {
+        const prev = prevSnapshot.items[r.id];
+        if (!prev) continue;
+        const badges = [];
+        if (prev.status === "prep" && r.status !== "prep") {
+          badges.push({ type: "open", label: "NEW オープン" });
+        }
+        if (
+          typeof prev.snowCm === "number" &&
+          prev.snowCm >= 0 &&
+          typeof r.snowCm === "number" &&
+          r.snowCm >= 0 &&
+          r.snowCm - prev.snowCm >= 10
+        ) {
+          badges.push({ type: "snow", label: `↑ 積雪+${r.snowCm - prev.snowCm}cm` });
+        }
+        if (
+          typeof prev.openCourses === "number" &&
+          typeof r.openCourses === "number" &&
+          r.openCourses > prev.openCourses
+        ) {
+          badges.push({ type: "courses", label: `↑ +${r.openCourses - prev.openCourses}コース` });
+        }
+        if (badges.length > 0) {
+          diffMap.set(r.id, badges);
+        }
+      }
+      return diffMap;
+    }
+
+    function renderChangeBadges(resort) {
+      const badges = RESORT_DIFFS.get(resort.id);
+      if (!badges || badges.length === 0) return "";
+      return `<div class="change-badges" aria-label="前回閲覧時からの変化">${badges
+        .map((b) => `<span class="change-badge is-change-${escapeHtml(b.type)}">${escapeHtml(b.label)}</span>`)
+        .join("")}</div>`;
+    }
+
+    function isDayTripArea(resort) {
+      if (DAYTRIP_PREFS.has(resort.pref)) return true;
+      if (resort.pref === "長野") {
+        return NAGANO_DAYTRIP_KEYWORDS.some((kw) => resort.subArea.includes(kw));
+      }
+      return false;
+    }
+
+    function getOpenCoursesSortValue(resort) {
+      if (typeof resort.openCourses === "number") return resort.openCourses;
+      return resort.status === "partial" ? 0.5 : -1;
+    }
+
+    function getOpenRateSortValue(resort) {
+      if (typeof resort.openCourses === "number" && resort.totalCourses > 0) {
+        return (resort.openCourses / resort.totalCourses) * 100;
+      }
+      return -1;
+    }
+
+    function renderDepartureContent(resort) {
+      const cities = Array.isArray(resort.departureCities) ? resort.departureCities : [];
+      if (cities.length === 0) {
+        return `<span class="unconfirmed-pill">${escapeHtml(DEPARTURE_UNCONFIRMED)}</span>`;
+      }
+      return `<span class="dep-pill-list">${cities.map((c) => `<span class="dep-pill">${escapeHtml(c)}</span>`).join("")}</span>`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getTourBadgeClass(label) {
+      if (label.includes("バスツアー")) return "tour-bus";
+      if (label.includes("新幹線")) return "tour-rail";
+      return "tour-car";
+    }
+
+    function parseCourseWidthMeters(widthStr) {
+      if (!widthStr || widthStr === UNCONFIRMED) return -1;
+      const matches = [...String(widthStr).matchAll(/(\d+(?:\.\d+)?)\s*m/gi)];
+      if (matches.length === 0) return -1;
+      return Math.max(...matches.map((m) => parseFloat(m[1])));
+    }
+
+    function detectSurfaceCautions(slopeNote) {
+      const note = String(slopeNote || "");
+      const reasons = [];
+      if (/ブッシュ/.test(note)) reasons.push("ブッシュ");
+      if (/小石|石露出|石に注意|石が出|岩・|岩や/.test(note)) reasons.push("小石・岩");
+      if (/雪薄|雪の薄|薄雪|積雪薄|雪が薄/.test(note)) reasons.push("雪薄");
+      if (/狭い/.test(note)) reasons.push("狭い箇所");
+      if (/規制/.test(note)) reasons.push("一部規制");
+      const penalty = reasons.length >= 2 ? 10 : reasons.length === 1 ? 5 : 0;
+      return { reasons, penalty };
+    }
+
+    function getSatisfactionInfo(resort) {
+      if (resort.status === "prep") {
+        return {
+          score: 0,
+          sortScore: 0,
+          maxWeight: 0,
+          tier: "prep",
+          label: "0点（滑走不可）",
+          shortLabel: "0点",
+          breakdown: "準備中（滑走不可）",
+          provisionalNote: "",
+          cautions: [],
+          penalty: 0,
+          isProvisional: false
+        };
+      }
+
+      const { reasons, penalty } = detectSurfaceCautions(resort.slopeNote);
+      let earned = 0;
+      let maxWeight = 0;
+      const parts = [];
+      const missing = [];
+
+      // 1) Open courses absolute count (weight 40)
+      const hasOpenCount = typeof resort.openCourses === "number";
+      if (hasOpenCount) {
+        const effCount = (resort.openCoursesMax && resort.openCoursesMax > resort.openCourses)
+          ? (resort.openCourses + resort.openCoursesMax) / 2
+          : resort.openCourses;
+        let cPts = 0;
+        if (effCount >= 10) cPts = 40;
+        else if (effCount >= 8) cPts = 38;
+        else if (effCount >= 6) cPts = 35;
+        else if (effCount >= 5) cPts = 31;
+        else if (effCount >= 4) cPts = 27;
+        else if (effCount >= 3) cPts = 22;
+        else if (effCount >= 2) cPts = 16;
+        else if (effCount >= 1) cPts = 10;
+        earned += cPts;
+        maxWeight += 40;
+        const countLabel = (resort.openCoursesMax && resort.openCoursesMax > resort.openCourses)
+          ? `${resort.openCourses}〜${resort.openCoursesMax}本開放`
+          : `${resort.openCourses}本開放`;
+        parts.push(countLabel);
+
+        // 2) Open rate (weight 20)
+        if (typeof resort.totalCourses === "number" && resort.totalCourses > 0) {
+          const ratio = Math.min(1, effCount / resort.totalCourses);
+          earned += ratio * 20;
+          maxWeight += 20;
+          parts.push(`${Math.round(ratio * 100)}%`);
+        } else {
+          missing.push("開放率");
+        }
+      } else {
+        missing.push("開放本数");
+      }
+
+      // 3) Snow depth (weight 25)
+      if (typeof resort.snowCm === "number" && resort.snowCm >= 0) {
+        let sPts = 4;
+        if (resort.snowCm >= 80) sPts = 25;
+        else if (resort.snowCm >= 60) sPts = 22;
+        else if (resort.snowCm >= 45) sPts = 18;
+        else if (resort.snowCm >= 30) sPts = 13;
+        else if (resort.snowCm >= 20) sPts = 8;
+        earned += sPts;
+        maxWeight += 25;
+        parts.push(`積雪${resort.snowCm}cm`);
+      } else {
+        missing.push("積雪");
+      }
+
+      // 4) Distance (weight 10) & Course width (weight 5) -> combined 15pt when both available
+      if (typeof resort.distanceM === "number" && resort.distanceM > 0) {
+        let dPts = 2.5;
+        if (resort.distanceM >= 2500) dPts = 10;
+        else if (resort.distanceM >= 1500) dPts = 9;
+        else if (resort.distanceM >= 1000) dPts = 7.5;
+        else if (resort.distanceM >= 600) dPts = 5.5;
+        else if (resort.distanceM >= 400) dPts = 4;
+        earned += dPts;
+        maxWeight += 10;
+        const distLabel = resort.distanceM >= 1000
+          ? `距離${(resort.distanceM / 1000).toFixed(1).replace(/\.0$/, "")}km`
+          : `距離${resort.distanceM}m`;
+        parts.push(distLabel);
+      } else {
+        missing.push("距離");
+      }
+
+      const widthM = parseCourseWidthMeters(resort.courseWidth);
+      if (widthM > 0) {
+        let wPts = 2.5;
+        if (widthM >= 50) wPts = 5;
+        else if (widthM >= 30) wPts = 4;
+        else if (widthM >= 20) wPts = 3;
+        else if (widthM >= 12) wPts = 2;
+        earned += wPts;
+        maxWeight += 5;
+        parts.push(`幅${Math.round(widthM)}m`);
+      } else {
+        missing.push("コース幅");
+      }
+
+      if (maxWeight === 0) {
+        return {
+          score: null,
+          sortScore: 0.5,
+          maxWeight: 0,
+          tier: "unknown",
+          label: "算出不可（データ未発表）",
+          shortLabel: "データ未発表",
+          breakdown: "一部開放（詳細データ未発表）",
+          provisionalNote: "開放本数・積雪・距離未発表のため算出不可",
+          cautions: reasons,
+          penalty,
+          isProvisional: true
+        };
+      }
+
+      const rawNormalized = (earned / maxWeight) * 100;
+      const baseScore = (!hasOpenCount && resort.status === "partial")
+        ? Math.round(20 + rawNormalized * 0.45)
+        : Math.round(rawNormalized);
+      const finalScore = Math.max(0, Math.min(100, baseScore - penalty));
+      const tier = finalScore >= 70 ? "high" : finalScore >= 40 ? "mid" : "low";
+      const isProvisional = missing.length > 0;
+      const provisionalNote = isProvisional
+        ? `${missing.join("・")}未発表のため暫定算出`
+        : "";
+
+      return {
+        score: finalScore,
+        sortScore: finalScore,
+        maxWeight,
+        tier,
+        label: isProvisional ? `${finalScore}点（暫定）` : `${finalScore}点`,
+        shortLabel: `${finalScore}点`,
+        breakdown: parts.join(" / "),
+        provisionalNote,
+        cautions: reasons,
+        penalty,
+        isProvisional
+      };
+    }
+
+    function renderSatisfactionTrack(sat) {
+      if (sat.tier === "unknown") {
+        return `
+          <div class="gauge-track" role="progressbar" aria-label="滑走満足度目安（データ未発表）">
+            <div class="gauge-fill is-indeterminate"></div>
+          </div>
+        `;
+      }
+      const fillClass = `is-sat-${sat.tier}`;
+      return `
+        <div class="gauge-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${sat.score}" aria-label="滑走満足度目安 ${sat.score}点">
+          <div class="gauge-fill ${fillClass}" style="width: ${sat.score}%;"></div>
+        </div>
+      `;
+    }
+
+    const SVG_ICON_PATHS = {
+      sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+      cloud: '<path d="M17.5 19H9a5 5 0 1 1 .9-9.9A6 6 0 0 1 21 12a4.5 4.5 0 0 1-3.5 7Z"/>',
+      fog: '<path d="M4 10h16M4 14h16M6 18h12M6 6h10"/>',
+      rain: '<path d="M17.5 15H9a5 5 0 1 1 .9-9.9A6 6 0 0 1 21 8a4.5 4.5 0 0 1-3.5 7Z"/><path d="M8 19v2M12 19v2M16 19v2"/>',
+      snowflake: '<path d="M12 2v20M4.93 7l14.14 10M19.07 7L4.93 17M10 4l2 2 2-2M10 20l2-2 2 2"/>',
+      bolt: '<path d="M17.5 14H9a5 5 0 1 1 .9-9.9A6 6 0 0 1 21 7a4.5 4.5 0 0 1-3.5 7Z"/><path d="m13 13-3 5h4l-2 4"/>',
+      camera: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
+      mapPin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+      alertTriangle: '<path d="m10.29 3.86-8.4 14.55A2 2 0 0 0 3.6 21h16.8a2 2 0 0 0 1.71-2.59L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/>',
+      star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+      square: '<rect x="3" y="3" width="18" height="18" rx="3"/>',
+      checkSquare: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="m8 12 3 3 5-6"/>'
+    };
+
+    function iconSvg(name, extraClass) {
+      const paths = SVG_ICON_PATHS[name] || "";
+      const cls = extraClass ? `ui-icon ${extraClass}` : "ui-icon";
+      return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+    }
+
+    function renderCautionBadge(sat) {
+      if (!sat.cautions || sat.cautions.length === 0) return "";
+      const detail = `${sat.cautions.join("・")} / -${sat.penalty}点`;
+      return `<span class="caution-badge">${iconSvg("alertTriangle", "ui-icon-sm")}<span>路面注意（${escapeHtml(detail)}）</span></span>`;
+    }
+
+    function renderSatisfactionDetails(sat) {
+      const breakdownHtml = sat.breakdown
+        ? `<div class="sat-breakdown">${escapeHtml(sat.breakdown)}</div>`
+        : "";
+      const provHtml = sat.provisionalNote
+        ? `<div class="sat-provisional">${escapeHtml(sat.provisionalNote)}</div>`
+        : "";
+      const cautionHtml = renderCautionBadge(sat);
+      return `<div class="sat-meta-area">${breakdownHtml}${provHtml}${cautionHtml}</div>`;
+    }
+
+    function getWmoWeatherMeta(code) {
+      if (typeof code !== "number" || Number.isNaN(code)) {
+        return { svgName: "cloud", label: "不明" };
+      }
+      if (code === 0) return { svgName: "sun", label: "晴" };
+      if (code >= 1 && code <= 3) return { svgName: "cloud", label: "曇" };
+      if (code === 45 || code === 48) return { svgName: "fog", label: "霧" };
+      if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return { svgName: "rain", label: "雨" };
+      if ((code >= 71 && code <= 77) || code === 85 || code === 86) return { svgName: "snowflake", label: "雪" };
+      if (code >= 95 && code <= 99) return { svgName: "bolt", label: "雷雨" };
+      return { svgName: "cloud", label: "曇" };
+    }
+
+    function formatSnowAmount(val) {
+      if (typeof val !== "number" || Number.isNaN(val)) return "-";
+      const rounded = Math.round(val * 10) / 10;
+      return `${rounded % 1 === 0 ? rounded.toFixed(0) : rounded.toFixed(1)}cm`;
+    }
+
+    function formatTempRange(minVal, maxVal) {
+      const hasMin = typeof minVal === "number" && !Number.isNaN(minVal);
+      const hasMax = typeof maxVal === "number" && !Number.isNaN(maxVal);
+      if (hasMin && hasMax) return `${minVal}〜${maxVal}℃`;
+      if (hasMax) return `最高${maxVal}℃`;
+      if (hasMin) return `最低${minVal}℃`;
+      return "";
+    }
+
+    function formatShortDateJa(dateStr) {
+      if (typeof dateStr !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return dateStr || "";
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const dow = ["日", "月", "火", "水", "木", "金", "土"][new Date(y, m - 1, d).getDay()];
+      return `${m}/${d}(${dow})`;
+    }
+
+    function getShiftDateStr(dateStr, deltaDays) {
+      if (typeof dateStr !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return "";
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const dt = new Date(y, m - 1, d + deltaDays);
+      const mm = String(dt.getMonth() + 1).padStart(2, "0");
+      const dd = String(dt.getDate()).padStart(2, "0");
+      return `${dt.getFullYear()}-${mm}-${dd}`;
+    }
+
+    function getNormalizedWeatherDays(weather) {
+      if (!weather || typeof weather !== "object") return [];
+      if (Array.isArray(weather.daily) && weather.daily.length > 0) {
+        return weather.daily.filter((d) => d && typeof d === "object" && d.date);
+      }
+      const fallback = [];
+      if (weather.today && typeof weather.today === "object") {
+        fallback.push({ ...weather.today, offsetDays: 0, isPast: false });
+      }
+      if (weather.tomorrow && typeof weather.tomorrow === "object") {
+        fallback.push({ ...weather.tomorrow, offsetDays: 1, isPast: false });
+      }
+      return fallback;
+    }
+
+    function getTodayWeatherDay(weather) {
+      if (!weather || typeof weather !== "object") return null;
+      if (weather.today && typeof weather.today === "object") return weather.today;
+      const days = getNormalizedWeatherDays(weather);
+      return days.find((d) => d.offsetDays === 0) || days[0] || null;
+    }
+
+    function getYesterdayWeatherDay(weather) {
+      if (!weather || typeof weather !== "object") return null;
+      const days = getNormalizedWeatherDays(weather);
+      const byOffset = days.find((d) => d.offsetDays === -1);
+      if (byOffset) return byOffset;
+      const today = getTodayWeatherDay(weather);
+      if (today && today.date) {
+        const yestStr = getShiftDateStr(today.date, -1);
+        if (yestStr) {
+          return days.find((d) => d.date === yestStr) || null;
+        }
+      }
+      return null;
+    }
+
+    function renderCardWeatherSummary(resort) {
+      const today = getTodayWeatherDay(resort.weather);
+      if (!today) return "";
+      const meta = getWmoWeatherMeta(today.weatherCode);
+      const tempText = formatTempRange(today.tempMin, today.tempMax);
+      const snowText = formatSnowAmount(today.snowfallCm);
+      const yest = getYesterdayWeatherDay(resort.weather);
+      const yestBadge = (yest && typeof yest.snowfallCm === "number" && yest.snowfallCm > 0)
+        ? `<span class="weather-yest-badge">昨日+${escapeHtml(formatSnowAmount(yest.snowfallCm))}</span>`
+        : "";
+      return `
+        <div class="weather-summary-strip" aria-label="今日の天気と降雪予報">
+          <span class="weather-summary-label">今日</span>
+          <span class="weather-summary-main">
+            <span class="weather-cond-inline">${iconSvg(meta.svgName, "ui-icon-sm")}<span>${escapeHtml(meta.label)}</span></span>
+            ${tempText ? `<span>${escapeHtml(tempText)}</span>` : ""}
+            <span class="weather-snow-val">降雪${escapeHtml(snowText)}</span>
+          </span>
+          ${yestBadge}
+        </div>
+      `;
+    }
+
+    function renderTableWeatherSummary(resort) {
+      const today = getTodayWeatherDay(resort.weather);
+      if (!today) return "";
+      const meta = getWmoWeatherMeta(today.weatherCode);
+      const tempText = formatTempRange(today.tempMin, today.tempMax);
+      const snowText = formatSnowAmount(today.snowfallCm);
+      const yest = getYesterdayWeatherDay(resort.weather);
+      const yestBadge = (yest && typeof yest.snowfallCm === "number" && yest.snowfallCm > 0)
+        ? `<span class="weather-yest-badge">昨日+${escapeHtml(formatSnowAmount(yest.snowfallCm))}</span>`
+        : "";
+      return `
+        <div class="table-weather-inline">
+          <span class="weather-cond-inline">今日 <strong>${iconSvg(meta.svgName, "ui-icon-sm")} ${escapeHtml(meta.label)}</strong></span>
+          ${tempText ? `<span>${escapeHtml(tempText)}</span>` : ""}
+          <span class="weather-snow-val">降雪${escapeHtml(snowText)}</span>
+          ${yestBadge}
+        </div>
+      `;
+    }
+
+    function renderWeatherForecastBox(resort) {
+      const weather = resort.weather;
+      const days = getNormalizedWeatherDays(weather);
+      if (days.length === 0) return "";
+
+      const hasPast = days.some((d) => d.isPast || (typeof d.offsetDays === "number" && d.offsetDays < 0));
+      const title = hasPast ? "直近2日〜今後4日の天気・降雪推移" : "天気・降雪予報";
+      const pastSum = (weather && typeof weather.snowfallPast2dCm === "number" && weather.snowfallPast2dCm > 0)
+        ? `<span class="weather-past-sum">直近2日降雪計 +${escapeHtml(formatSnowAmount(weather.snowfallPast2dCm))}</span>`
+        : "";
+
+      const chipsHtml = days.map((d) => {
+        const isPast = Boolean(d.isPast || (typeof d.offsetDays === "number" && d.offsetDays < 0));
+        const isToday = d.offsetDays === 0;
+        let tagText = "予報";
+        if (d.offsetDays === -2) tagText = "過去";
+        else if (d.offsetDays === -1) tagText = "昨日";
+        else if (isToday) tagText = "今日";
+        else if (d.offsetDays === 1) tagText = "明日";
+        else if (isPast) tagText = "過去";
+
+        const meta = getWmoWeatherMeta(d.weatherCode);
+        const tempText = formatTempRange(d.tempMin, d.tempMax) || "-";
+        const hasSnow = typeof d.snowfallCm === "number" && d.snowfallCm > 0;
+        const snowText = typeof d.snowfallCm === "number" ? formatSnowAmount(d.snowfallCm) : "-";
+
+        return `
+          <div class="weather-day-chip ${isPast ? "is-past" : ""} ${isToday ? "is-today" : ""}">
+            <span class="weather-day-tag">${escapeHtml(tagText)}</span>
+            <span class="weather-day-date">${escapeHtml(formatShortDateJa(d.date))}</span>
+            <span class="weather-day-icon">${iconSvg(meta.svgName, "ui-icon-sm")}<span>${escapeHtml(meta.label)}</span></span>
+            <span class="weather-day-temp">${escapeHtml(tempText)}</span>
+            <span class="weather-day-snow ${hasSnow ? "has-snow" : ""}">降雪 ${escapeHtml(snowText)}</span>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="weather-forecast-box">
+          <div class="weather-forecast-header">
+            <h3 class="weather-forecast-title">${escapeHtml(title)}</h3>
+            ${pastSum}
+          </div>
+          <div class="weather-daily-strip">${chipsHtml}</div>
+        </div>
+      `;
+    }
+
+    function getWeatherSearchUrl(resort) {
+      return `https://www.google.com/search?q=${encodeURIComponent(resort.name + " 天気予報 積雪")}`;
+    }
+
+    function getLivecamSearchUrl(resort) {
+      return `https://www.google.com/search?q=${encodeURIComponent(resort.name + " ライブカメラ")}`;
+    }
+
+    function getGoogleMapsUrl(resort) {
+      return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(resort.name)}`;
+    }
+
+    function renderUtilityLinks(resort) {
+      return `
+        <div class="utility-links" aria-label="天気・ライブカメラ・経路の確認リンク">
+          <a class="utility-link" href="${escapeHtml(getWeatherSearchUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("sun", "ui-icon-sm")}<span>天気予報</span></a>
+          <a class="utility-link" href="${escapeHtml(getLivecamSearchUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("camera", "ui-icon-sm")}<span>ライブカメラ</span></a>
+          <a class="utility-link" href="${escapeHtml(getGoogleMapsUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("mapPin", "ui-icon-sm")}<span>経路・マップ</span></a>
+        </div>
+      `;
+    }
+
+    function buildCompareShareText(selected) {
+      const lines = [`【スキー場 比較メモ】（${selected.length}ヶ所）`];
+      for (const r of selected) {
+        const statusMeta = STATUS_META[r.status];
+        const sat = getSatisfactionInfo(r);
+        const cities = Array.isArray(r.departureCities) ? r.departureCities : [];
+        const depText = cities.length > 0 ? cities.join("・") : "出発地要確認";
+
+        let statusLine = statusMeta.label;
+        if (sat.score !== null) {
+          statusLine += ` ／ 滑走満足度目安：${sat.label}`;
+        }
+        if (sat.cautions && sat.cautions.length > 0) {
+          statusLine += `（路面注意：${sat.cautions.join("・")}）`;
+        }
+
+        lines.push("");
+        lines.push(`■ ${r.name}（${r.pref}・${r.subArea}）`);
+        lines.push(`・状況：${statusLine}`);
+        lines.push(`・積雪 / コース：${r.snowDepth} ／ ${r.courses}`);
+        const todayW = getTodayWeatherDay(r.weather);
+        if (todayW) {
+          const wMeta = getWmoWeatherMeta(todayW.weatherCode);
+          const tempText = formatTempRange(todayW.tempMin, todayW.tempMax);
+          const snowText = formatSnowAmount(todayW.snowfallCm);
+          const weatherParts = [wMeta.label];
+          if (tempText) weatherParts.push(tempText);
+          lines.push(`・天気（今日）：${weatherParts.join(" ")}／降雪${snowText}`);
+        }
+        lines.push(`・出発地：${depText}`);
+        if (r.officialUrl) {
+          lines.push(`・公式：${r.officialUrl}`);
+        }
+        lines.push(`・マップ：${getGoogleMapsUrl(r)}`);
+      }
+      return lines.join("\n");
+    }
+
+    function copyTextFallback(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.top = "-9999px";
+      textarea.style.left = "-9999px";
+      document.body.appendChild(textarea);
+      textarea.select();
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(textarea);
+      return ok;
+    }
+
+    async function copyTextToClipboard(text) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) {
+          return copyTextFallback(text);
+        }
+      }
+      return copyTextFallback(text);
+    }
+
+    let compareCopyResetTimer = null;
+    let urlCopyResetTimer = null;
+
+    function resetCompareCopyButton() {
+      const btn = document.getElementById("compare-copy-btn");
+      if (!btn) return;
+      if (compareCopyResetTimer) {
+        clearTimeout(compareCopyResetTimer);
+        compareCopyResetTimer = null;
+      }
+      btn.textContent = "比較をコピー";
+      btn.classList.remove("is-copied");
+    }
+
+    async function handleCopyCompare() {
+      const selected = state.compareIds.map((id) => RESORT_BY_ID.get(id)).filter(Boolean);
+      if (selected.length === 0) return;
+      const text = buildCompareShareText(selected);
+      const copied = await copyTextToClipboard(text);
+
+      if (copied) {
+        const btn = document.getElementById("compare-copy-btn");
+        if (compareCopyResetTimer) clearTimeout(compareCopyResetTimer);
+        btn.textContent = "コピーしました！";
+        btn.classList.add("is-copied");
+        compareCopyResetTimer = setTimeout(() => {
+          resetCompareCopyButton();
+        }, 2000);
+      }
+    }
+
+    function buildStateQueryString() {
+      const params = new URLSearchParams();
+      if (state.areas.size > 0) params.set("area", [...state.areas].join(","));
+      if (state.statuses.size > 0) params.set("status", [...state.statuses].join(","));
+      if (state.accesses.size > 0) params.set("access", [...state.accesses].join(","));
+      if (state.departures.size > 0) params.set("dep", [...state.departures].join(","));
+      if (state.includeUnconfirmedDeparture) params.set("depUnconf", "1");
+      const activeQuick = Object.keys(state.quick).filter((k) => state.quick[k]);
+      if (activeQuick.length > 0) params.set("quick", activeQuick.join(","));
+      if (state.query) params.set("q", state.query);
+      if (!state.hidePrep) params.set("hidePrep", "0");
+      if (state.favoritesOnly) params.set("fav", "1");
+      if (state.sort !== "default") params.set("sort", state.sort);
+      if (state.viewExplicit) params.set("view", state.view);
+      if (state.activePreset) params.set("preset", state.activePreset);
+      if (state.compareIds.length > 0) params.set("compare", state.compareIds.join(","));
+      return params.toString();
+    }
+
+    function buildShareableUrl() {
+      const qs = buildStateQueryString();
+      try {
+        const url = new URL(window.location.href);
+        url.search = qs ? `?${qs}` : "";
+        return url.toString();
+      } catch (e) {
+        const base = String(window.location.href || "").split("?")[0].split("#")[0];
+        const hash = window.location.hash || "";
+        return qs ? `${base}?${qs}${hash}` : `${base}${hash}`;
+      }
+    }
+
+    function syncStateToUrl() {
+      try {
+        const qs = buildStateQueryString();
+        const base = window.location.pathname || "";
+        const hash = window.location.hash || "";
+        const nextUrl = qs ? `${base}?${qs}${hash}` : `${base}${hash}`;
+        if (window.history && typeof window.history.replaceState === "function") {
+          window.history.replaceState(null, "", nextUrl);
+        }
+      } catch (e) {
+        // Ignore history.replaceState restrictions on local file:// origins
+      }
+    }
+
+    function applyScenePreset(presetKey, skipRender) {
+      if (presetKey === "reset") {
+        resetAllFilters();
+        return;
+      }
+      state.areas.clear();
+      state.statuses.clear();
+      state.accesses.clear();
+      state.departures.clear();
+      state.includeUnconfirmedDeparture = false;
+      state.quick.snow50 = false;
+      state.quick.courses3 = false;
+      state.quick.daytrip = false;
+      state.hidePrep = true;
+      state.query = "";
+      state.favoritesOnly = false;
+
+      if (presetKey === "nocar-daytrip") {
+        state.accesses.add("bus");
+        state.accesses.add("shinkansen");
+        state.quick.daytrip = true;
+        state.hidePrep = true;
+        state.sort = "satisfaction";
+        state.activePreset = "nocar-daytrip";
+      } else if (presetKey === "snow-priority") {
+        state.quick.snow50 = true;
+        state.hidePrep = true;
+        state.sort = "snow";
+        state.activePreset = "snow-priority";
+      } else if (presetKey === "courses-3plus") {
+        state.quick.courses3 = true;
+        state.hidePrep = true;
+        state.sort = "satisfaction";
+        state.activePreset = "courses-3plus";
+      } else {
+        state.activePreset = null;
+      }
+
+      if (!skipRender) {
+        syncFilterUI();
+        renderAll();
+      }
+    }
+
+    function restoreStateFromUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search || "");
+        if ([...params.keys()].length === 0) return;
+
+        const validAreas = new Set(RESORTS.map((r) => r.pref));
+        const validStatuses = new Set(["full", "partial", "prep"]);
+        const validAccess = new Set(["bus", "shinkansen", "car"]);
+        const validDeps = new Set(["新宿", "東京", "上野", "池袋", "大宮", "横浜"]);
+        const validSorts = new Set(["default", "satisfaction", "status", "snow", "distance", "openCourses", "openRate"]);
+        const validPresets = new Set(["nocar-daytrip", "snow-priority", "courses-3plus"]);
+
+        const preset = params.get("preset");
+        if (preset && validPresets.has(preset)) {
+          applyScenePreset(preset, true);
+        }
+
+        const area = params.get("area");
+        if (area !== null) {
+          state.areas.clear();
+          area.split(",").map((s) => s.trim()).forEach((v) => {
+            if (v && v !== "all" && validAreas.has(v)) state.areas.add(v);
+          });
+        }
+
+        const status = params.get("status");
+        if (status !== null) {
+          state.statuses.clear();
+          status.split(",").map((s) => s.trim()).forEach((v) => {
+            if (v && v !== "all" && validStatuses.has(v)) state.statuses.add(v);
+          });
+        }
+
+        const access = params.get("access");
+        if (access !== null) {
+          state.accesses.clear();
+          access.split(",").map((s) => s.trim()).forEach((v) => {
+            if (v === "public") {
+              state.accesses.add("bus");
+              state.accesses.add("shinkansen");
+            } else if (v && v !== "all" && validAccess.has(v)) {
+              state.accesses.add(v);
+            }
+          });
+        }
+
+        const dep = params.get("dep");
+        if (dep !== null) {
+          state.departures.clear();
+          dep.split(",").map((s) => s.trim()).filter((s) => validDeps.has(s)).forEach((c) => {
+            state.departures.add(c);
+          });
+        }
+
+        if (params.has("depUnconf")) {
+          state.includeUnconfirmedDeparture = params.get("depUnconf") === "1";
+        }
+
+        const quick = params.get("quick");
+        if (quick !== null) {
+          state.quick.snow50 = false;
+          state.quick.courses3 = false;
+          state.quick.daytrip = false;
+          quick.split(",").map((s) => s.trim()).forEach((k) => {
+            if (k in state.quick) state.quick[k] = true;
+          });
+        }
+
+        if (params.has("q")) {
+          state.query = params.get("q") || "";
+        }
+
+        if (params.has("hidePrep")) {
+          state.hidePrep = params.get("hidePrep") !== "0";
+        } else if (state.statuses.has("prep")) {
+          state.hidePrep = false;
+        }
+        if (state.statuses.has("prep") && state.hidePrep) {
+          state.hidePrep = false;
+        }
+
+        if (params.has("fav")) {
+          state.favoritesOnly = params.get("fav") === "1";
+        }
+
+        const sort = params.get("sort");
+        if (sort && validSorts.has(sort)) state.sort = sort;
+
+        const view = params.get("view");
+        if (view === "card" || view === "cards") {
+          state.view = "card";
+          state.viewExplicit = true;
+        } else if (view === "table") {
+          state.view = "table";
+          state.viewExplicit = true;
+        }
+
+        const compare = params.get("compare");
+        if (compare) {
+          const restoredIds = [];
+          for (const rawId of compare.split(",")) {
+            const id = rawId.trim();
+            if (RESORT_BY_ID.has(id) && !restoredIds.includes(id)) {
+              restoredIds.push(id);
+              if (restoredIds.length >= MAX_COMPARE) break;
+            }
+          }
+          state.compareIds = restoredIds;
+        }
+      } catch (e) {
+        // Ignore malformed URL query strings
+      }
+    }
+
+    async function handleCopyCurrentUrl() {
+      syncStateToUrl();
+      const shareUrl = buildShareableUrl();
+      const copied = await copyTextToClipboard(shareUrl);
+      if (copied) {
+        const btn = document.getElementById("copy-url-btn");
+        if (!btn) return;
+        const labelEl = btn.querySelector(".btn-label");
+        if (urlCopyResetTimer) clearTimeout(urlCopyResetTimer);
+        if (labelEl) {
+          labelEl.textContent = "コピーしました！";
+        } else {
+          btn.textContent = "コピーしました！";
+        }
+        btn.classList.add("is-copied");
+        urlCopyResetTimer = setTimeout(() => {
+          if (labelEl) {
+            labelEl.textContent = "現在の条件URLをコピー";
+          } else {
+            btn.textContent = "現在の条件URLをコピー";
+          }
+          btn.classList.remove("is-copied");
+          urlCopyResetTimer = null;
+        }, 2000);
+      }
+    }
+
+    function updateTimestampElements() {
+      const displayTime = FETCHED_AT || "未取得";
+      const globalTextEl = document.getElementById("global-updated-at-text");
+      if (globalTextEl) {
+        globalTextEl.textContent = `最終確認：${displayTime}`;
+      } else {
+        const globalEl = document.getElementById("global-updated-at");
+        if (globalEl) globalEl.textContent = `最終確認：${displayTime}`;
+      }
+      const notesEl = document.getElementById("notes-updated-at");
+      if (notesEl && FETCHED_AT) {
+        notesEl.textContent = `${FETCHED_AT}時点`;
+      }
+      const footerEl = document.getElementById("footer-updated-at");
+      if (footerEl) {
+        footerEl.textContent = displayTime;
+      }
+    }
+
+    function initFooterMeta() {
+      const updatedEl = document.getElementById("footer-updated-at");
+      if (updatedEl) {
+        updatedEl.textContent = FETCHED_AT || "読み込み中…";
+      }
+      const feedbackLink = document.getElementById("feedback-form-link");
+      const feedbackNote = document.getElementById("feedback-form-note");
+      if (!feedbackLink || !feedbackNote) return;
+
+      const trimmedUrl = String(FEEDBACK_FORM_URL || "").trim();
+      if (trimmedUrl) {
+        feedbackLink.setAttribute("href", trimmedUrl);
+        feedbackLink.setAttribute("target", "_blank");
+        feedbackLink.setAttribute("rel", "noopener noreferrer");
+        feedbackLink.classList.remove("is-pending");
+        feedbackNote.textContent = "";
+      } else {
+        feedbackLink.setAttribute("href", "#feedback-form-note");
+        feedbackLink.removeAttribute("target");
+        feedbackLink.removeAttribute("rel");
+        feedbackLink.classList.add("is-pending");
+        feedbackNote.textContent = "フォーム準備中です（公開前にGoogleフォームURLを設定予定）";
+        if (!feedbackLink.dataset.bound) {
+          feedbackLink.dataset.bound = "1";
+          feedbackLink.addEventListener("click", (e) => {
+            e.preventDefault();
+            feedbackNote.textContent = "フォーム準備中です（公開前にGoogleフォームURLを設定予定）";
+            feedbackNote.classList.add("is-emphasized");
+          });
+        }
+      }
+    }
+
+    function showDataLoading() {
+      const banner = document.getElementById("data-status");
+      if (!banner) return;
+      banner.hidden = false;
+      banner.classList.remove("is-error");
+      banner.innerHTML = `
+        <div class="data-loading-row">
+          <span class="data-spinner" aria-hidden="true"></span>
+          <span>ゲレンデデータを読み込んでいます…</span>
+        </div>
+      `;
+    }
+
+    function hideDataStatus() {
+      const banner = document.getElementById("data-status");
+      if (banner) {
+        banner.hidden = true;
+      }
+    }
+
+    function showDataError() {
+      const banner = document.getElementById("data-status");
+      const grid = document.getElementById("cards-grid");
+      const tableSection = document.getElementById("table-section");
+      const empty = document.getElementById("empty-state");
+      if (grid) {
+        grid.innerHTML = "";
+        grid.classList.add("is-hidden");
+      }
+      if (tableSection) {
+        tableSection.classList.remove("is-visible");
+      }
+      if (empty) {
+        empty.classList.remove("visible");
+      }
+
+      const globalTextEl = document.getElementById("global-updated-at-text");
+      if (globalTextEl) globalTextEl.textContent = "最終確認：読み込み失敗";
+      const footerEl = document.getElementById("footer-updated-at");
+      if (footerEl) footerEl.textContent = "読み込み失敗";
+
+      if (!banner) return;
+      const isFileProtocol = window.location && window.location.protocol === "file:";
+      const guidance = isFileProtocol
+        ? "ローカルファイルを直接開いている（file://）場合、ブラウザのセキュリティ制限により resorts.json を読み込めないことがあります。公開URL（GitHub Pages）またはローカルWebサーバー経由で開いてください。"
+        : "通信環境やファイルの配置をご確認のうえ、再読み込みをお試しください。";
+
+      banner.hidden = false;
+      banner.classList.add("is-error");
+      banner.innerHTML = `
+        <h2 class="data-error-title">ゲレンデデータ（resorts.json）を読み込めませんでした</h2>
+        <p class="data-error-desc">${escapeHtml(guidance)}</p>
+        <button type="button" class="data-retry-btn" id="data-retry-btn">再読み込み</button>
+      `;
+      const retryBtn = document.getElementById("data-retry-btn");
+      if (retryBtn) {
+        retryBtn.addEventListener("click", () => {
+          initApp();
+        });
+      }
+    }
+
+    function renderCourseMapLink(resort) {
+      if (resort.courseMapUrl) {
+        return `
+          <a class="map-link" href="${escapeHtml(resort.courseMapUrl)}" target="_blank" rel="noopener noreferrer">
+            コースマップ ↗
+          </a>
+        `;
+      }
+      return `<span class="map-unavailable">コースマップ：公式ページから確認</span>`;
+    }
+
+    function updateSummaryCounts() {
+      const counts = { all: RESORTS.length, full: 0, partial: 0, prep: 0 };
+      for (const r of RESORTS) {
+        if (counts[r.status] !== undefined) counts[r.status]++;
+      }
+      document.getElementById("sum-all").textContent = counts.all;
+      document.getElementById("total-count").textContent = counts.all;
+      document.getElementById("sum-full").textContent = counts.full;
+      document.getElementById("sum-partial").textContent = counts.partial;
+      document.getElementById("sum-prep").textContent = counts.prep;
+    }
+
+    function updateFavCountUI() {
+      document.getElementById("fav-count").textContent = state.favorites.size;
+    }
+
+    function syncFilterUI() {
+      document.querySelectorAll("#filter-presets .preset-btn[data-preset]").forEach((btn) => {
+        const key = btn.dataset.preset;
+        if (key === "reset") return;
+        const active = state.activePreset === key;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+      document.querySelectorAll("#filter-area .chip").forEach((btn) => {
+        const val = btn.dataset.value;
+        btn.classList.toggle("active", val === "all" ? state.areas.size === 0 : state.areas.has(val));
+      });
+      document.querySelectorAll("#filter-status .chip").forEach((btn) => {
+        const val = btn.dataset.value;
+        btn.classList.toggle("active", val === "all" ? state.statuses.size === 0 : state.statuses.has(val));
+      });
+      document.querySelectorAll("#filter-access .chip").forEach((btn) => {
+        const val = btn.dataset.value;
+        btn.classList.toggle("active", val === "all" ? state.accesses.size === 0 : state.accesses.has(val));
+      });
+      document.querySelectorAll("#filter-departure .chip").forEach((btn) => {
+        const val = btn.dataset.value;
+        if (val === "all") {
+          btn.classList.toggle("active", state.departures.size === 0 && !state.includeUnconfirmedDeparture);
+        } else if (val === "include-unconfirmed") {
+          btn.classList.toggle("active", state.includeUnconfirmedDeparture);
+        } else {
+          btn.classList.toggle("active", state.departures.has(val));
+        }
+      });
+      document.querySelectorAll("#filter-quick .chip").forEach((btn) => {
+        const active = Boolean(state.quick[btn.dataset.quick]);
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+      document.querySelectorAll("#filter-favorites .chip").forEach((btn) => {
+        const isFavBtn = btn.dataset.value === "fav";
+        btn.classList.toggle("active", isFavBtn ? state.favoritesOnly : !state.favoritesOnly);
+      });
+      document.querySelectorAll(".summary-card").forEach((card) => {
+        const s = card.dataset.summaryStatus;
+        card.classList.toggle("is-active", s === "all" ? state.statuses.size === 0 : state.statuses.has(s));
+      });
+
+      const hidePrepToggle = document.getElementById("hide-prep-toggle");
+      hidePrepToggle.checked = state.hidePrep;
+
+      const searchInput = document.getElementById("search-input");
+      if (searchInput.value !== state.query) {
+        searchInput.value = state.query;
+      }
+      document.getElementById("search-clear-btn").classList.toggle("is-visible", state.query.length > 0);
+
+      document.getElementById("sort-select").value = state.sort;
+
+      const cardBtn = document.getElementById("view-card-btn");
+      const tableBtn = document.getElementById("view-table-btn");
+      cardBtn.classList.toggle("active", state.view === "card");
+      cardBtn.setAttribute("aria-pressed", String(state.view === "card"));
+      tableBtn.classList.toggle("active", state.view === "table");
+      tableBtn.setAttribute("aria-pressed", String(state.view === "table"));
+      updateFavCountUI();
+    }
+
+    function renderValue(value) {
+      if (value === UNCONFIRMED) {
+        return `<span class="unconfirmed-pill">${escapeHtml(value)}</span>`;
+      }
+      return escapeHtml(value);
+    }
+
+    function getFilteredSortedResorts() {
+      const tokens = state.query
+        .trim()
+        .toLowerCase()
+        .split(/[\s\u3000]+/)
+        .filter(Boolean);
+
+      let filtered = RESORTS.filter((resort) => {
+        if (state.hidePrep && !state.statuses.has("prep") && resort.status === "prep") return false;
+        if (state.areas.size > 0 && !state.areas.has(resort.pref)) return false;
+        if (state.statuses.size > 0 && !state.statuses.has(resort.status)) return false;
+        if (state.accesses.size > 0 && !resort.accessModes.some((m) => state.accesses.has(m))) return false;
+        if (state.favoritesOnly && !state.favorites.has(resort.id)) return false;
+
+        // Departure filter (multi-select cities + optional include-unconfirmed)
+        const cities = Array.isArray(resort.departureCities) ? resort.departureCities : [];
+        if (state.departures.size > 0) {
+          const matchesCity = cities.some((c) => state.departures.has(c));
+          const matchesUnconfirmed = state.includeUnconfirmedDeparture && cities.length === 0;
+          if (!matchesCity && !matchesUnconfirmed) return false;
+        } else if (state.includeUnconfirmedDeparture) {
+          if (cities.length !== 0) return false;
+        }
+
+        // Quick filters (AND)
+        if (state.quick.snow50 && resort.snowCm < 50) return false;
+        if (state.quick.courses3 && !(typeof resort.openCourses === "number" && resort.openCourses >= 3)) return false;
+        if (state.quick.daytrip && !isDayTripArea(resort)) return false;
+
+        // Keyword search (AND across space-separated tokens)
+        if (tokens.length > 0) {
+          const depText = cities.length > 0 ? cities.join(" ") : DEPARTURE_UNCONFIRMED;
+          const haystack = [
+            resort.name,
+            resort.pref,
+            resort.subArea,
+            resort.slopeNote,
+            resort.accessDetails.bus,
+            resort.accessDetails.shinkansen,
+            resort.accessDetails.car,
+            depText
+          ].join(" ").toLowerCase();
+          if (!tokens.every((t) => haystack.includes(t))) return false;
+        }
+
+        return true;
+      });
+
+      if (state.sort === "satisfaction") {
+        filtered = [...filtered].sort((a, b) => {
+          const sa = getSatisfactionInfo(a);
+          const sb = getSatisfactionInfo(b);
+          if (sb.sortScore !== sa.sortScore) return sb.sortScore - sa.sortScore;
+          if (sb.maxWeight !== sa.maxWeight) return sb.maxWeight - sa.maxWeight;
+          const cntDiff = getOpenCoursesSortValue(b) - getOpenCoursesSortValue(a);
+          return cntDiff !== 0 ? cntDiff : b.snowCm - a.snowCm;
+        });
+      } else if (state.sort === "status") {
+        filtered = [...filtered].sort((a, b) => {
+          const diff = STATUS_META[a.status].rank - STATUS_META[b.status].rank;
+          return diff !== 0 ? diff : b.snowCm - a.snowCm;
+        });
+      } else if (state.sort === "snow") {
+        filtered = [...filtered].sort((a, b) => b.snowCm - a.snowCm);
+      } else if (state.sort === "distance") {
+        filtered = [...filtered].sort((a, b) => {
+          if (b.distanceM !== a.distanceM) return b.distanceM - a.distanceM;
+          const statusDiff = STATUS_META[a.status].rank - STATUS_META[b.status].rank;
+          return statusDiff !== 0 ? statusDiff : b.snowCm - a.snowCm;
+        });
+      } else if (state.sort === "openCourses") {
+        filtered = [...filtered].sort((a, b) => {
+          const diff = getOpenCoursesSortValue(b) - getOpenCoursesSortValue(a);
+          if (diff !== 0) return diff;
+          const rateDiff = getOpenRateSortValue(b) - getOpenRateSortValue(a);
+          return rateDiff !== 0 ? rateDiff : b.snowCm - a.snowCm;
+        });
+      } else if (state.sort === "openRate") {
+        filtered = [...filtered].sort((a, b) => {
+          const diff = getOpenRateSortValue(b) - getOpenRateSortValue(a);
+          if (diff !== 0) return diff;
+          const cntDiff = getOpenCoursesSortValue(b) - getOpenCoursesSortValue(a);
+          return cntDiff !== 0 ? cntDiff : b.snowCm - a.snowCm;
+        });
+      }
+
+      return filtered;
+    }
+
+    function syncCompareBarOffset() {
+      const bar = document.getElementById("compare-bar");
+      if (state.compareIds.length > 0 && bar) {
+        const h = Math.ceil(bar.getBoundingClientRect().height || 96);
+        document.documentElement.style.setProperty("--compare-bar-h", `${h}px`);
+      } else {
+        document.documentElement.style.removeProperty("--compare-bar-h");
+      }
+    }
+
+    function renderCompareBar() {
+      const bar = document.getElementById("compare-bar");
+      const countEl = document.getElementById("compare-count");
+      const chipsEl = document.getElementById("compare-chips");
+      const openBtn = document.getElementById("compare-open-btn");
+      const limitMsg = document.getElementById("compare-limit-msg");
+      const count = state.compareIds.length;
+
+      countEl.textContent = count;
+      bar.classList.toggle("is-visible", count > 0);
+      document.body.classList.toggle("has-compare-bar", count > 0);
+      limitMsg.classList.toggle("is-visible", state.compareLimitWarn);
+
+      chipsEl.innerHTML = state.compareIds.map((id) => {
+        const r = RESORT_BY_ID.get(id);
+        if (!r) return "";
+        return `
+          <span class="compare-selected-chip">
+            <span class="compare-selected-name">${escapeHtml(r.name)}</span>
+            <button type="button" class="compare-chip-remove" data-compare-remove="${escapeHtml(id)}" aria-label="${escapeHtml(r.name)}を比較から外す">×</button>
+          </span>
+        `;
+      }).join("");
+
+      if (count >= 2) {
+        openBtn.disabled = false;
+        openBtn.textContent = `横並び比較を開く（${count}ヶ所）`;
+      } else {
+        openBtn.disabled = true;
+        openBtn.textContent = "あと1ヶ所選ぶと比較できます";
+      }
+
+      syncCompareBarOffset();
+    }
+
+    function renderCompareModalContent() {
+      const selected = state.compareIds.map((id) => RESORT_BY_ID.get(id)).filter(Boolean);
+      const titleEl = document.getElementById("compare-modal-title");
+      const bodyEl = document.getElementById("compare-modal-body");
+
+      titleEl.textContent = `スキー場 横並び比較（${selected.length}ヶ所）`;
+
+      const headCells = selected.map((r) => {
+        const statusMeta = STATUS_META[r.status];
+        return `
+          <td>
+            <div class="compare-col-head">
+              <div class="compare-col-top">
+                <span class="area-tag">${escapeHtml(r.pref)}・${escapeHtml(r.subArea)}</span>
+                <button type="button" class="compare-remove-inline" data-compare-modal-remove="${escapeHtml(r.id)}">外す ×</button>
+              </div>
+              <div class="compare-col-name">${escapeHtml(r.name)}</div>
+              <div>
+                <span class="status-badge ${statusMeta.className}">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  ${escapeHtml(statusMeta.label)}
+                </span>
+              </div>
+            </div>
+          </td>
+        `;
+      }).join("");
+
+      const snowCells = selected.map((r) => `<td><strong>${renderValue(r.snowDepth)}</strong></td>`).join("");
+      const weatherCells = selected.map((r) => {
+        const forecastHtml = renderWeatherForecastBox(r);
+        if (!forecastHtml) {
+          return `<td><span class="unconfirmed-pill">天気データ未取得</span></td>`;
+        }
+        return `<td><div class="compare-weather-cell">${renderCardWeatherSummary(r)}${forecastHtml}</div></td>`;
+      }).join("");
+      const gaugeCells = selected.map((r) => {
+        const sat = getSatisfactionInfo(r);
+        return `
+          <td>
+            <div class="table-gauge-text">
+              <span class="sat-score-val is-sat-${sat.tier}">${escapeHtml(sat.label)}</span>
+            </div>
+            ${renderSatisfactionTrack(sat)}
+            ${renderSatisfactionDetails(sat)}
+          </td>
+        `;
+      }).join("");
+      const distCells = selected.map((r) => `<td>${renderValue(r.distance)}</td>`).join("");
+      const widthCells = selected.map((r) => `<td>${renderValue(r.courseWidth)}</td>`).join("");
+      const depCells = selected.map((r) => `<td>${renderDepartureContent(r)}</td>`).join("");
+      const accessCells = selected.map((r) => `
+        <td>
+          <ul class="table-access-list">
+            <li><strong>関東発バス：</strong>${escapeHtml(r.accessDetails.bus)}</li>
+            <li><strong>新幹線・電車：</strong>${escapeHtml(r.accessDetails.shinkansen)}</li>
+            <li><strong>車：</strong>${escapeHtml(r.accessDetails.car)}</li>
+          </ul>
+        </td>
+      `).join("");
+      const noteCells = selected.map((r) => `<td>${escapeHtml(r.slopeNote)}</td>`).join("");
+      const linkCells = selected.map((r) => `
+        <td>
+          <div class="compare-links-col">
+            <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+              公式ゲレンデ情報 ↗
+            </a>
+            ${renderCourseMapLink(r)}
+            ${renderUtilityLinks(r)}
+          </div>
+        </td>
+      `).join("");
+
+      bodyEl.innerHTML = `
+        <table class="compare-table">
+          <tbody>
+            <tr><th>スキー場</th>${headCells}</tr>
+            <tr><th>積雪量</th>${snowCells}</tr>
+            <tr><th>天気・降雪推移</th>${weatherCells}</tr>
+            <tr><th>滑走満足度目安</th>${gaugeCells}</tr>
+            <tr><th>滑走可能距離</th>${distCells}</tr>
+            <tr><th>コース幅</th>${widthCells}</tr>
+            <tr><th>出発地</th>${depCells}</tr>
+            <tr><th>アクセス目安</th>${accessCells}</tr>
+            <tr><th>メモ</th>${noteCells}</tr>
+            <tr><th>公式／マップ</th>${linkCells}</tr>
+          </tbody>
+        </table>
+      `;
+    }
+
+    function openCompareModal() {
+      if (state.compareIds.length < 2) return;
+      renderCompareModalContent();
+      const overlay = document.getElementById("compare-modal-overlay");
+      overlay.hidden = false;
+      overlay.classList.add("is-open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCompareModal() {
+      const overlay = document.getElementById("compare-modal-overlay");
+      overlay.classList.remove("is-open");
+      overlay.hidden = true;
+      document.body.style.overflow = "";
+      resetCompareCopyButton();
+    }
+
+    function toggleCompare(id) {
+      const idx = state.compareIds.indexOf(id);
+      if (idx !== -1) {
+        state.compareIds.splice(idx, 1);
+        state.compareLimitWarn = false;
+      } else {
+        if (state.compareIds.length >= MAX_COMPARE) {
+          state.compareLimitWarn = true;
+          renderCompareBar();
+          return;
+        }
+        state.compareIds.push(id);
+        state.compareLimitWarn = false;
+      }
+      renderCompareBar();
+      renderAll();
+      const overlay = document.getElementById("compare-modal-overlay");
+      if (overlay.classList.contains("is-open")) {
+        if (state.compareIds.length < 2) {
+          closeCompareModal();
+        } else {
+          renderCompareModalContent();
+        }
+      }
+    }
+
+    function clearCompare() {
+      state.compareIds = [];
+      state.compareLimitWarn = false;
+      closeCompareModal();
+      renderCompareBar();
+      renderAll();
+    }
+
+    function renderAll() {
+      if (!isDataLoaded) return;
+      const filtered = getFilteredSortedResorts();
+      const grid = document.getElementById("cards-grid");
+      const tableSection = document.getElementById("table-section");
+      const tableBody = document.getElementById("table-body");
+      const empty = document.getElementById("empty-state");
+      const emptyTitle = document.getElementById("empty-title");
+      const emptyDesc = document.getElementById("empty-desc");
+
+      document.getElementById("result-count").textContent = filtered.length;
+      syncStateToUrl();
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        grid.classList.add("is-hidden");
+        tableBody.innerHTML = "";
+        tableSection.classList.remove("is-visible");
+        if (state.favoritesOnly && state.favorites.size === 0) {
+          emptyTitle.textContent = "お気に入りに登録されたスキー場がありません";
+          emptyDesc.textContent = "各スキー場の「お気に入り」ボタンを押すと、ここに一覧表示されます。";
+        } else {
+          emptyTitle.textContent = "条件に一致するスキー場がありません";
+          emptyDesc.textContent = "絞り込み条件を少し広げるか、条件をリセットして再度ご確認ください。";
+        }
+        empty.classList.add("visible");
+        return;
+      }
+
+      empty.classList.remove("visible");
+
+      if (state.view === "card") {
+        tableSection.classList.remove("is-visible");
+        grid.classList.remove("is-hidden");
+        grid.innerHTML = filtered.map((r) => {
+          const statusMeta = STATUS_META[r.status];
+          const isFav = state.favorites.has(r.id);
+          const isCompared = state.compareIds.includes(r.id);
+          const isCardOpen = state.expandedCardIds.has(r.id);
+          const sat = getSatisfactionInfo(r);
+          const snowClass = r.snowDepth === UNCONFIRMED ? "metric-value is-unconfirmed" : "metric-value";
+
+          const tourHtml = r.tourTags
+            .map((tag) => `<span class="tour-badge ${getTourBadgeClass(tag)}">${escapeHtml(tag)}</span>`)
+            .join("");
+
+          return `
+            <article class="resort-card ${isFav ? "is-fav-card" : ""} ${isCompared ? "is-compare-card" : ""}" data-id="${escapeHtml(r.id)}">
+              <div class="card-header">
+                <div class="card-meta-top">
+                  <span class="area-tag">${escapeHtml(r.pref)}・${escapeHtml(r.subArea)}</span>
+                  <div class="card-meta-right">
+                    <span class="status-badge ${statusMeta.className}">
+                      <span class="status-dot" aria-hidden="true"></span>
+                      ${escapeHtml(statusMeta.label)}
+                    </span>
+                  </div>
+                </div>
+                <div class="card-title-row">
+                  <h2 class="resort-name">${escapeHtml(r.name)}</h2>
+                  <div class="card-action-btns">
+                    <button type="button" class="compare-btn ${isCompared ? "is-compared" : ""}" data-compare-id="${escapeHtml(r.id)}" aria-pressed="${isCompared}" aria-label="${escapeHtml(r.name)}を横並び比較に${isCompared ? "解除" : "追加"}">
+                      ${iconSvg(isCompared ? "checkSquare" : "square", "ui-icon-sm")}
+                      <span>${isCompared ? "比較中" : "比較"}</span>
+                    </button>
+                    <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav-id="${escapeHtml(r.id)}" aria-pressed="${isFav}" aria-label="${escapeHtml(r.name)}をお気に入りに${isFav ? "解除" : "追加"}">
+                      ${iconSvg("star", isFav ? "ui-icon-sm ui-icon-star-filled" : "ui-icon-sm")}
+                      <span>${isFav ? "お気に入り済" : "お気に入り"}</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tour-badges">${tourHtml}</div>
+                ${renderChangeBadges(r)}
+              </div>
+
+              <div class="card-body">
+                <div class="metrics-grid">
+                  <div class="metric-box">
+                    <span class="metric-label">積雪量</span>
+                    <div class="${snowClass}">${escapeHtml(r.snowDepth)}</div>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label">コース数</span>
+                    <div class="metric-value">${escapeHtml(r.courses)}</div>
+                  </div>
+                </div>
+
+                <div class="course-gauge-box">
+                  <div class="course-gauge-header">
+                    <span class="course-gauge-title">滑走満足度目安</span>
+                    <span class="sat-score-val is-sat-${sat.tier}">${escapeHtml(sat.label)}</span>
+                  </div>
+                  ${renderSatisfactionTrack(sat)}
+                  ${renderSatisfactionDetails(sat)}
+                </div>
+
+                ${renderCardWeatherSummary(r)}
+
+                <div class="card-departure-strip">
+                  <span class="departure-row-label">出発地：</span>
+                  ${renderDepartureContent(r)}
+                </div>
+
+                <details class="card-details" data-card-details="${escapeHtml(r.id)}" ${isCardOpen ? "open" : ""}>
+                  <summary class="card-details-summary">詳細・天気推移・アクセス・確認リンク</summary>
+                  <div class="card-details-body">
+                    ${renderWeatherForecastBox(r)}
+                    <dl class="detail-list">
+                      <div class="detail-row">
+                        <dt>滑走可能距離</dt>
+                        <dd>${renderValue(r.distance)}</dd>
+                      </div>
+                      <div class="detail-row">
+                        <dt>コース幅</dt>
+                        <dd>${renderValue(r.courseWidth)}</dd>
+                      </div>
+                      <div class="detail-row">
+                        <dt>滑走範囲メモ</dt>
+                        <dd>${escapeHtml(r.slopeNote)}</dd>
+                      </div>
+                    </dl>
+
+                    <div class="access-box">
+                      <h3 class="access-heading">関東圏からのアクセス目安</h3>
+                      <ul class="access-items">
+                        <li>
+                          <span class="access-mode">関東発バス</span>
+                          <span>${escapeHtml(r.accessDetails.bus)}</span>
+                        </li>
+                        <li>
+                          <span class="access-mode">新幹線・電車</span>
+                          <span>${escapeHtml(r.accessDetails.shinkansen)}</span>
+                        </li>
+                        <li>
+                          <span class="access-mode">車</span>
+                          <span>${escapeHtml(r.accessDetails.car)}</span>
+                        </li>
+                      </ul>
+                    </div>
+
+                    ${renderUtilityLinks(r)}
+                  </div>
+                </details>
+              </div>
+
+              <div class="card-footer">
+                <div class="card-footer-meta">
+                  <span class="checked-at">取得：${escapeHtml(r.checkedAt)}</span>
+                </div>
+                <div class="card-links">
+                  <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+                    公式ゲレンデ情報 ↗
+                  </a>
+                  ${renderCourseMapLink(r)}
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      } else {
+        grid.classList.add("is-hidden");
+        tableSection.classList.add("is-visible");
+        tableBody.innerHTML = filtered.map((r) => {
+          const statusMeta = STATUS_META[r.status];
+          const isFav = state.favorites.has(r.id);
+          const isCompared = state.compareIds.includes(r.id);
+          const isExpanded = state.expandedTableIds.has(r.id);
+          const sat = getSatisfactionInfo(r);
+          const tourHtml = r.tourTags
+            .map((tag) => `<span class="tour-badge ${getTourBadgeClass(tag)}">${escapeHtml(tag)}</span>`)
+            .join("");
+
+          const tableWeatherDetail = renderWeatherForecastBox(r);
+          const detailRowHtml = isExpanded ? `
+            <tr class="table-detail-row" data-detail-for="${escapeHtml(r.id)}">
+              <td colspan="8">
+                <div class="table-detail-panel">
+                  ${tableWeatherDetail ? `<div class="table-detail-weather">${tableWeatherDetail}</div>` : ""}
+                  <div class="table-detail-grid">
+                    <div class="table-detail-block">
+                      <h3 class="table-detail-heading">滑走詳細・コンディションメモ</h3>
+                      <div class="table-detail-specs">
+                        <span><span class="table-detail-spec-label">コース数：</span>${escapeHtml(r.courses)}</span>
+                        <span><span class="table-detail-spec-label">滑走可能距離：</span>${renderValue(r.distance)}</span>
+                        <span><span class="table-detail-spec-label">コース幅：</span>${renderValue(r.courseWidth)}</span>
+                      </div>
+                      <p class="table-detail-note">${escapeHtml(r.slopeNote)}</p>
+                    </div>
+                    <div class="table-detail-block">
+                      <h3 class="table-detail-heading">関東圏からのアクセス目安</h3>
+                      <ul class="table-access-list">
+                        <li><strong>関東発バス：</strong>${escapeHtml(r.accessDetails.bus)}</li>
+                        <li><strong>新幹線・電車：</strong>${escapeHtml(r.accessDetails.shinkansen)}</li>
+                        <li><strong>車：</strong>${escapeHtml(r.accessDetails.car)}</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="table-detail-footer">
+                    <div class="table-detail-primary-links">
+                      <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+                        公式ゲレンデ情報 ↗
+                      </a>
+                      ${renderCourseMapLink(r)}
+                    </div>
+                    ${renderUtilityLinks(r)}
+                  </div>
+                </div>
+              </td>
+            </tr>
+          ` : "";
+
+          return `
+            <tr class="table-summary-row ${isFav ? "is-fav-row" : ""} ${isCompared ? "is-compare-row" : ""} ${isExpanded ? "is-expanded" : ""}" data-id="${escapeHtml(r.id)}" data-row-id="${escapeHtml(r.id)}">
+              <td class="td-fav">
+                <button type="button" class="fav-btn fav-btn-compact ${isFav ? "is-fav" : ""}" data-fav-id="${escapeHtml(r.id)}" aria-pressed="${isFav}" aria-label="${escapeHtml(r.name)}をお気に入りに${isFav ? "解除" : "追加"}" title="${isFav ? "お気に入り解除" : "お気に入り追加"}">
+                  ${iconSvg("star", isFav ? "ui-icon-star-filled" : "")}
+                </button>
+              </td>
+              <td class="td-cmp">
+                <button type="button" class="compare-btn compare-btn-compact ${isCompared ? "is-compared" : ""}" data-compare-id="${escapeHtml(r.id)}" aria-pressed="${isCompared}" aria-label="${escapeHtml(r.name)}を横並び比較に${isCompared ? "解除" : "追加"}" title="${isCompared ? "比較から外す" : "比較に追加"}">
+                  ${iconSvg(isCompared ? "checkSquare" : "square", "")}
+                </button>
+              </td>
+              <td class="td-name">
+                <div class="table-resort-name">${escapeHtml(r.name)}</div>
+                <div class="table-sub-meta">
+                  <span class="area-tag">${escapeHtml(r.pref)}・${escapeHtml(r.subArea)}</span>
+                  ${tourHtml}
+                </div>
+                ${renderTableWeatherSummary(r)}
+                ${renderChangeBadges(r)}
+              </td>
+              <td class="td-status">
+                <span class="status-badge ${statusMeta.className}">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  ${escapeHtml(statusMeta.label)}
+                </span>
+              </td>
+              <td class="td-snow">${renderValue(r.snowDepth)}</td>
+              <td class="td-sat table-gauge-cell">
+                <div class="table-gauge-text">
+                  <span class="sat-score-val is-sat-${sat.tier}">${escapeHtml(sat.label)}</span>
+                </div>
+                ${renderSatisfactionTrack(sat)}
+                ${renderSatisfactionDetails(sat)}
+              </td>
+              <td class="td-dep table-dep-cell">${renderDepartureContent(r)}</td>
+              <td class="td-detail">
+                <button type="button" class="table-detail-toggle-btn ${isExpanded ? "is-open" : ""}" data-table-toggle="${escapeHtml(r.id)}" aria-expanded="${isExpanded}">
+                  ${isExpanded ? "閉じる ▲" : "詳細 ▼"}
+                </button>
+              </td>
+            </tr>
+            ${detailRowHtml}
+          `;
+        }).join("");
+      }
+    }
+
+    function toggleTableRow(id) {
+      if (state.expandedTableIds.has(id)) {
+        state.expandedTableIds.delete(id);
+      } else {
+        state.expandedTableIds.add(id);
+      }
+      renderAll();
+    }
+
+    function toggleFavorite(id) {
+      if (state.favorites.has(id)) {
+        state.favorites.delete(id);
+      } else {
+        state.favorites.add(id);
+      }
+      saveFavorites(state.favorites);
+      updateFavCountUI();
+      renderAll();
+    }
+
+    function resetAllFilters() {
+      state.areas.clear();
+      state.statuses.clear();
+      state.accesses.clear();
+      state.departures.clear();
+      state.includeUnconfirmedDeparture = false;
+      state.quick.snow50 = false;
+      state.quick.courses3 = false;
+      state.quick.daytrip = false;
+      state.hidePrep = true;
+      state.query = "";
+      state.favoritesOnly = false;
+      state.sort = "default";
+      state.activePreset = null;
+      syncFilterUI();
+      renderAll();
+    }
+
+    function resetToHome() {
+      state.areas.clear();
+      state.statuses.clear();
+      state.accesses.clear();
+      state.departures.clear();
+      state.includeUnconfirmedDeparture = false;
+      state.quick.snow50 = false;
+      state.quick.courses3 = false;
+      state.quick.daytrip = false;
+      state.hidePrep = true;
+      state.query = "";
+      state.favoritesOnly = false;
+      state.sort = "default";
+      state.activePreset = null;
+      state.compareIds = [];
+      state.compareLimitWarn = false;
+      state.expandedTableIds.clear();
+      state.expandedCardIds.clear();
+      state.view = getDefaultViewMode();
+      state.viewExplicit = false;
+      closeCompareModal();
+      syncFilterUI();
+      renderCompareBar();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function bindEvents() {
+      if (eventsBound) return;
+      eventsBound = true;
+
+      const homeTrigger = document.getElementById("hero-home-trigger");
+      if (homeTrigger) {
+        homeTrigger.addEventListener("click", () => {
+          resetToHome();
+        });
+        homeTrigger.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            resetToHome();
+          }
+        });
+      }
+
+      document.getElementById("filter-presets").addEventListener("click", (e) => {
+        const btn = e.target.closest(".preset-btn[data-preset]");
+        if (!btn) return;
+        applyScenePreset(btn.dataset.preset);
+      });
+
+      const searchInput = document.getElementById("search-input");
+      searchInput.addEventListener("input", (e) => {
+        state.query = e.target.value;
+        state.activePreset = null;
+        document.getElementById("search-clear-btn").classList.toggle("is-visible", state.query.length > 0);
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("search-clear-btn").addEventListener("click", () => {
+        state.query = "";
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+        searchInput.focus();
+      });
+
+      document.getElementById("filter-quick").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        const key = btn.dataset.quick;
+        if (key in state.quick) {
+          state.quick[key] = !state.quick[key];
+          state.activePreset = null;
+          syncFilterUI();
+          renderAll();
+        }
+      });
+
+      document.getElementById("filter-area").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        const val = btn.dataset.value;
+        if (val === "all") {
+          state.areas.clear();
+        } else if (state.areas.has(val)) {
+          state.areas.delete(val);
+        } else {
+          state.areas.add(val);
+        }
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("filter-status").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        const val = btn.dataset.value;
+        if (val === "all") {
+          state.statuses.clear();
+        } else if (state.statuses.has(val)) {
+          state.statuses.delete(val);
+        } else {
+          state.statuses.add(val);
+          if (val === "prep") {
+            state.hidePrep = false;
+          }
+        }
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("filter-access").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        const val = btn.dataset.value;
+        if (val === "all") {
+          state.accesses.clear();
+        } else if (state.accesses.has(val)) {
+          state.accesses.delete(val);
+        } else {
+          state.accesses.add(val);
+        }
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("filter-departure").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        const val = btn.dataset.value;
+        if (val === "all") {
+          state.departures.clear();
+          state.includeUnconfirmedDeparture = false;
+        } else if (val === "include-unconfirmed") {
+          state.includeUnconfirmedDeparture = !state.includeUnconfirmedDeparture;
+        } else {
+          if (state.departures.has(val)) {
+            state.departures.delete(val);
+          } else {
+            state.departures.add(val);
+          }
+        }
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("filter-favorites").addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        state.favoritesOnly = btn.dataset.value === "fav";
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("hide-prep-toggle").addEventListener("change", (e) => {
+        state.hidePrep = e.target.checked;
+        if (state.hidePrep && state.statuses.has("prep")) {
+          state.statuses.delete("prep");
+        }
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.querySelectorAll(".summary-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const s = card.dataset.summaryStatus;
+          state.statuses.clear();
+          if (s !== "all") {
+            state.statuses.add(s);
+            if (s === "prep") {
+              state.hidePrep = false;
+            }
+          }
+          state.activePreset = null;
+          syncFilterUI();
+          renderAll();
+        });
+      });
+
+      document.getElementById("view-card-btn").addEventListener("click", () => {
+        if (state.view === "card") return;
+        state.view = "card";
+        state.viewExplicit = true;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("view-table-btn").addEventListener("click", () => {
+        if (state.view === "table") return;
+        state.view = "table";
+        state.viewExplicit = true;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("sort-select").addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        state.activePreset = null;
+        syncFilterUI();
+        renderAll();
+      });
+
+      document.getElementById("copy-url-btn").addEventListener("click", handleCopyCurrentUrl);
+      document.getElementById("reset-filters").addEventListener("click", resetAllFilters);
+      document.getElementById("empty-reset-btn").addEventListener("click", resetAllFilters);
+
+      // Track card <details> open state across re-renders (capture phase because toggle doesn't bubble)
+      document.getElementById("cards-grid").addEventListener("toggle", (e) => {
+        const det = e.target;
+        if (!det || !det.matches("details[data-card-details]")) return;
+        const id = det.dataset.cardDetails;
+        if (det.open) {
+          state.expandedCardIds.add(id);
+        } else {
+          state.expandedCardIds.delete(id);
+        }
+      }, true);
+
+      // Delegate favorite & compare clicks on both card and table views
+      document.getElementById("cards-grid").addEventListener("click", (e) => {
+        const favBtn = e.target.closest("[data-fav-id]");
+        if (favBtn) {
+          toggleFavorite(favBtn.dataset.favId);
+          return;
+        }
+        const cmpBtn = e.target.closest("[data-compare-id]");
+        if (cmpBtn) {
+          toggleCompare(cmpBtn.dataset.compareId);
+        }
+      });
+
+      document.getElementById("table-body").addEventListener("click", (e) => {
+        const favBtn = e.target.closest("[data-fav-id]");
+        if (favBtn) {
+          toggleFavorite(favBtn.dataset.favId);
+          return;
+        }
+        const cmpBtn = e.target.closest("[data-compare-id]");
+        if (cmpBtn) {
+          toggleCompare(cmpBtn.dataset.compareId);
+          return;
+        }
+        const toggleBtn = e.target.closest("[data-table-toggle]");
+        if (toggleBtn) {
+          toggleTableRow(toggleBtn.dataset.tableToggle);
+          return;
+        }
+        // Ignore links/other interactive controls inside detail rows or summary rows
+        if (e.target.closest("a, button, input, select, label")) return;
+        const summaryRow = e.target.closest("tr.table-summary-row[data-row-id]");
+        if (summaryRow) {
+          toggleTableRow(summaryRow.dataset.rowId);
+        }
+      });
+
+      // Back-to-top floating button & responsive compare bar height sync
+      const backToTopBtn = document.getElementById("back-to-top-btn");
+      function updateBackToTopVisibility() {
+        backToTopBtn.classList.toggle("is-visible", window.scrollY >= 400);
+      }
+      window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+      window.addEventListener("resize", syncCompareBarOffset, { passive: true });
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      updateBackToTopVisibility();
+
+      // Compare bar & modal events
+      document.getElementById("compare-chips").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-compare-remove]");
+        if (!btn) return;
+        toggleCompare(btn.dataset.compareRemove);
+      });
+
+      document.getElementById("compare-clear-btn").addEventListener("click", clearCompare);
+      document.getElementById("compare-open-btn").addEventListener("click", openCompareModal);
+      document.getElementById("compare-copy-btn").addEventListener("click", handleCopyCompare);
+      document.getElementById("compare-modal-close").addEventListener("click", closeCompareModal);
+
+      document.getElementById("compare-modal-overlay").addEventListener("click", (e) => {
+        if (e.target.id === "compare-modal-overlay") {
+          closeCompareModal();
+          return;
+        }
+        const removeBtn = e.target.closest("[data-compare-modal-remove]");
+        if (removeBtn) {
+          toggleCompare(removeBtn.dataset.compareModalRemove);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          const overlay = document.getElementById("compare-modal-overlay");
+          if (overlay.classList.contains("is-open")) {
+            closeCompareModal();
+          }
+        }
+      });
+    }
+
+    async function initApp() {
+      bindEvents();
+      initFooterMeta();
+      showDataLoading();
+
+      try {
+        const response = await fetch(RESORTS_DATA_URL, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const payload = await response.json();
+        if (!payload || !Array.isArray(payload.resorts) || payload.resorts.length === 0) {
+          throw new Error("Invalid resorts.json payload");
+        }
+
+        FETCHED_AT = typeof payload.fetchedAt === "string" ? payload.fetchedAt : "";
+        RESORTS = payload.resorts;
+        RESORT_BY_ID = new Map(RESORTS.map((r) => [r.id, r]));
+        state.favorites = loadFavorites();
+
+        // Compare against previous snapshot BEFORE saving current snapshot
+        PREVIOUS_SNAPSHOT = loadPreviousSnapshot();
+        RESORT_DIFFS = computeResortDiffs(PREVIOUS_SNAPSHOT);
+        saveCurrentSnapshot();
+
+        isDataLoaded = true;
+        hideDataStatus();
+        updateTimestampElements();
+        updateSummaryCounts();
+        initFooterMeta();
+        state.view = getDefaultViewMode();
+        state.viewExplicit = false;
+        restoreStateFromUrl();
+        syncFilterUI();
+        renderCompareBar();
+        renderAll();
+      } catch (err) {
+        console.error("Failed to load resorts.json:", err);
+        isDataLoaded = false;
+        showDataError();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

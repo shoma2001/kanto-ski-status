@@ -1,0 +1,577 @@
+{
+  "gala-yuzawa": {
+    "lat": 36.95139,
+    "lng": 138.77861,
+    "matchedName": "ガーラ湯沢スキー場"
+  },
+  "kandatsu": {
+    "lat": 36.91139,
+    "lng": 138.8125,
+    "matchedName": "神立スノーリゾート"
+  },
+  "naeba": {
+    "lat": 36.79444,
+    "lng": 138.77778,
+    "matchedName": "苗場スキー場"
+  },
+  "ishiuchi-maruyama": {
+    "lat": 36.97611,
+    "lng": 138.79472,
+    "matchedName": "石打丸山スキー場"
+  },
+  "kagura": {
+    "lat": 36.85,
+    "lng": 138.71667,
+    "matchedName": "かぐらスキー場"
+  },
+  "yuzawa-nakazato": {
+    "lat": 36.90972,
+    "lng": 138.84889,
+    "matchedName": "湯沢中里スノーリゾート"
+  },
+  "iwappara": {
+    "lat": 36.93889,
+    "lng": 138.84444,
+    "matchedName": "岩原スキー場"
+  },
+  "yuzawa-kogen": {
+    "lat": 36.94111,
+    "lng": 138.79389,
+    "matchedName": "湯沢高原スキー場"
+  },
+  "naspa": {
+    "lat": 36.92556,
+    "lng": 138.80556,
+    "matchedName": "NASPAスキーガーデン"
+  },
+  "yuzawa-park": {
+    "lat": 36.92412,
+    "lng": 138.85851,
+    "matchedName": "湯沢パークスキー場"
+  },
+  "nakazato-snowwood": {
+    "lat": 36.90394,
+    "lng": 138.85223,
+    "matchedName": "中里スノーウッドスキー場"
+  },
+  "maiko": {
+    "lat": 36.98222,
+    "lng": 138.82444,
+    "matchedName": "舞子スノーリゾート"
+  },
+  "joetsu-kokusai": {
+    "lat": 37.03333,
+    "lng": 138.81667,
+    "matchedName": "上越国際スキー場"
+  },
+  "hakkaisan": {
+    "lat": 37.11111,
+    "lng": 138.97778,
+    "matchedName": "六日町八海山スキー場"
+  },
+  "muika": {
+    "lat": 37.07361,
+    "lng": 138.83611,
+    "matchedName": "ムイカスノーリゾート"
+  },
+  "chateau-shiozawa": {
+    "lat": 37.05317,
+    "lng": 138.8297,
+    "matchedName": "シャトー塩沢スキー場"
+  },
+  "akakura-onsen": {
+    "lat": 36.89861,
+    "lng": 138.17222,
+    "matchedName": "赤倉温泉スキー場"
+  },
+  "akakura-kanko": {
+    "lat": 36.89034,
+    "lng": 138.16041,
+    "matchedName": "赤倉観光リゾートスキー場"
+  },
+  "myoko-suginohara": {
+    "lat": 36.85667,
+    "lng": 138.15556,
+    "matchedName": "妙高杉ノ原スキー場"
+  },
+  "ikenotaira": {
+    "lat": 36.8725,
+    "lng": 138.17194,
+    "matchedName": "池の平温泉スキー場"
+  },
+  "lotte-arai": {
+    "lat": 36.99089,
+    "lng": 138.18139,
+    "matchedName": "ロッテアライリゾート"
+  },
+  "cupid-valley": {
+    "lat": 37.05139,
+    "lng": 138.48611,
+    "matchedName": "キューピットバレイ"
+  },
+  "tsunan": {
+    "lat": 36.96333,
+    "lng": 138.68778,
+    "matchedName": "ニュー・グリーンピア津南"
+  },
+  "okutadami": {
+    "lat": 37.16194,
+    "lng": 139.24722,
+    "matchedName": "奥只見丸山スキー場"
+  },
+  "tambara": {
+    "lat": 36.77944,
+    "lng": 139.07444,
+    "matchedName": "たんばらスキーパーク"
+  },
+  "kawaba": {
+    "lat": 36.77805,
+    "lng": 139.11947,
+    "matchedName": "川場スキー場"
+  },
+  "norn-minakami": {
+    "lat": 36.74339,
+    "lng": 138.94242,
+    "matchedName": "ノルン水上スキー場"
+  },
+  "marunuma": {
+    "lat": 36.81148,
+    "lng": 139.34643,
+    "matchedName": "丸沼高原スキー場"
+  },
+  "hodaigi": {
+    "lat": 36.8315,
+    "lng": 139.08395,
+    "matchedName": "宝台樹スキー場"
+  },
+  "okutone": {
+    "lat": 36.79696,
+    "lng": 139.01115,
+    "matchedName": "奥利根スノーパーク"
+  },
+  "minakami-kogen": {
+    "lat": 36.85528,
+    "lng": 139.07611,
+    "matchedName": "水上高原スキーリゾート"
+  },
+  "fujiwara": {
+    "lat": 36.85265,
+    "lng": 139.06852,
+    "matchedName": "藤原スキー場"
+  },
+  "oze-iwakura": {
+    "lat": 36.82231,
+    "lng": 139.20661,
+    "matchedName": "ホワイトワールド尾瀬岩鞍"
+  },
+  "ogunahotaka": {
+    "lat": 36.77778,
+    "lng": 139.17139,
+    "matchedName": "スノーパル・オグナ武尊"
+  },
+  "ozetokura": {
+    "lat": 36.85056,
+    "lng": 139.23972,
+    "matchedName": "スノーパーク尾瀬戸倉"
+  },
+  "katashina-kogen": {
+    "lat": 36.81026,
+    "lng": 139.22189,
+    "matchedName": "かたしな高原スキー場"
+  },
+  "manza": {
+    "lat": 36.63611,
+    "lng": 138.50556,
+    "matchedName": "万座温泉スキー場"
+  },
+  "kusatsu": {
+    "lat": 36.62917,
+    "lng": 138.58583,
+    "matchedName": "草津温泉スキー場"
+  },
+  "palcall": {
+    "lat": 36.55663,
+    "lng": 138.45601,
+    "matchedName": "パルコール嬬恋リゾート スキー & ホテル"
+  },
+  "karuizawa-snowpark": {
+    "lat": 36.42306,
+    "lng": 138.62697,
+    "matchedName": "軽井沢スノーパーク"
+  },
+  "kazawa": {
+    "lat": 36.46561,
+    "lng": 138.42462,
+    "matchedName": "鹿沢スノーエリア"
+  },
+  "karuizawa-prince": {
+    "lat": 36.33611,
+    "lng": 138.64611,
+    "matchedName": "軽井沢プリンスホテルスキー場"
+  },
+  "sugadaira": {
+    "lat": 36.53389,
+    "lng": 138.3363,
+    "matchedName": "菅平高原スノーリゾート"
+  },
+  "shirakaba-2in1": {
+    "lat": 36.09444,
+    "lng": 138.26306,
+    "matchedName": "白樺2in1スキー場"
+  },
+  "happo-one": {
+    "lat": 36.70253,
+    "lng": 137.83681,
+    "matchedName": "白馬八方尾根スキー場"
+  },
+  "goryu47": {
+    "lat": 36.66299,
+    "lng": 137.83646,
+    "matchedName": "エイブル白馬五竜＆Hakuba47"
+  },
+  "tsugaike": {
+    "lat": 36.75056,
+    "lng": 137.86444,
+    "matchedName": "栂池高原スキー場"
+  },
+  "iwatake": {
+    "lat": 36.7175,
+    "lng": 137.85361,
+    "matchedName": "白馬岩岳スノーフィールド"
+  },
+  "cortina": {
+    "lat": 36.77547,
+    "lng": 137.88754,
+    "matchedName": "ホテルグリーンプラザ白馬"
+  },
+  "hakunori": {
+    "lat": 36.76528,
+    "lng": 137.875,
+    "matchedName": "白馬乗鞍温泉スキー場"
+  },
+  "kashimayari": {
+    "lat": 36.59861,
+    "lng": 137.82444,
+    "matchedName": "鹿島槍スキー場"
+  },
+  "sanosaka": {
+    "lat": 36.62222,
+    "lng": 137.8375,
+    "matchedName": "白馬さのさかスキー場"
+  },
+  "jiigatake": {
+    "lat": 36.56111,
+    "lng": 137.79722,
+    "matchedName": "爺ヶ岳スキー場"
+  },
+  "shiga-central": {
+    "lat": 36.73645,
+    "lng": 138.52045,
+    "matchedName": "志賀高原 一の瀬ファミリースキー場"
+  },
+  "yakebitaiyama": {
+    "lat": 36.75072,
+    "lng": 138.5184,
+    "matchedName": "志賀高原 焼額山スキー場"
+  },
+  "yokoteyama": {
+    "lat": 36.67278,
+    "lng": 138.51889,
+    "matchedName": "横手山・渋峠スキー場"
+  },
+  "ryuoo": {
+    "lat": 36.77934,
+    "lng": 138.47411,
+    "matchedName": "竜王スキーパーク"
+  },
+  "xjam-yomase": {
+    "lat": 36.79822,
+    "lng": 138.41959,
+    "matchedName": "X-JAM高井富士"
+  },
+  "komaruyama": {
+    "lat": 36.79365,
+    "lng": 138.45312,
+    "matchedName": "北志賀小丸山スキー場"
+  },
+  "nozawa": {
+    "lat": 36.90833,
+    "lng": 138.48194,
+    "matchedName": "野沢温泉スキー場"
+  },
+  "madarao": {
+    "lat": 36.8525,
+    "lng": 138.28972,
+    "matchedName": "斑尾高原スキー場"
+  },
+  "tangram": {
+    "lat": 36.85044,
+    "lng": 138.26417,
+    "matchedName": "タングラムスキーサーカス"
+  },
+  "togari": {
+    "lat": 36.94,
+    "lng": 138.37476,
+    "matchedName": "戸狩温泉スキー場"
+  },
+  "kurohime": {
+    "lat": 36.82583,
+    "lng": 138.15778,
+    "matchedName": "黒姫高原スノーパーク"
+  },
+  "togakushi": {
+    "lat": 36.74917,
+    "lng": 138.09889,
+    "matchedName": "戸隠スキー場"
+  },
+  "saku-parada": {
+    "lat": 36.29361,
+    "lng": 138.51028,
+    "matchedName": "佐久スキーガーデンパラダ"
+  },
+  "takamine": {
+    "lat": 36.40944,
+    "lng": 138.46444,
+    "matchedName": "アサマ2000パーク"
+  },
+  "yunomaru": {
+    "lat": 36.42778,
+    "lng": 138.41944,
+    "matchedName": "湯の丸スキー場"
+  },
+  "royalhill": {
+    "lat": 36.09684,
+    "lng": 138.23872,
+    "matchedName": "白樺湖ロイヤルヒルスキー場"
+  },
+  "shirakaba-kokusai": {
+    "lat": 36.12833,
+    "lng": 138.27778,
+    "matchedName": "白樺高原国際スキー場"
+  },
+  "kurumayama": {
+    "lat": 36.10396,
+    "lng": 138.20616,
+    "matchedName": "車山高原SKYPARKスキー場"
+  },
+  "blanche": {
+    "lat": 36.13556,
+    "lng": 138.19778,
+    "matchedName": "ブランシュたかやまスキーリゾート"
+  },
+  "pilatus": {
+    "lat": 36.06889,
+    "lng": 138.30194,
+    "matchedName": "ピラタス蓼科スノーリゾート"
+  },
+  "chateraise-nobeyama": {
+    "lat": 35.93056,
+    "lng": 138.49583,
+    "matchedName": "シャトレーゼスキーリゾート八ヶ岳"
+  },
+  "chateraise-koumi": {
+    "lat": 36.05402,
+    "lng": 138.40734,
+    "matchedName": "シャトレーゼスキーバレー小海"
+  },
+  "fujimi-panorama": {
+    "lat": 35.91028,
+    "lng": 138.19167,
+    "matchedName": "富士見パノラマリゾート"
+  },
+  "fujimi-kogen": {
+    "lat": 35.91928,
+    "lng": 138.30784,
+    "matchedName": "富士見高原スキー場"
+  },
+  "mt-norikura": {
+    "lat": 36.12,
+    "lng": 137.6125,
+    "matchedName": "Mt.乗鞍スノーリゾート"
+  },
+  "kisofukushima": {
+    "lat": 35.9481,
+    "lng": 137.67946,
+    "matchedName": "木曽福島スキー場"
+  },
+  "yabuhara": {
+    "lat": 35.96111,
+    "lng": 137.72944,
+    "matchedName": "やぶはら高原スキー場"
+  },
+  "kaida-mia": {
+    "lat": 35.93056,
+    "lng": 137.53056,
+    "matchedName": "開田高原マイアスキー場"
+  },
+  "ontake": {
+    "lat": 35.86595,
+    "lng": 137.52701,
+    "matchedName": "御嶽スキー場"
+  },
+  "fujiten": {
+    "lat": 35.44186,
+    "lng": 138.68806,
+    "matchedName": "ふじてんスノーリゾート"
+  },
+  "kamui-misaka": {
+    "lat": 35.58128,
+    "lng": 138.75466,
+    "matchedName": "カムイみさかスキー場"
+  },
+  "sunmeadows-kiyosato": {
+    "lat": 35.95,
+    "lng": 138.41056,
+    "matchedName": "サンメドウズ清里スキー場"
+  },
+  "hunter-mountain": {
+    "lat": 36.93806,
+    "lng": 139.75278,
+    "matchedName": "ハンターマウンテン塩原"
+  },
+  "edelweiss": {
+    "lat": 36.92222,
+    "lng": 139.75,
+    "matchedName": "エーデルワイス スキーリゾート"
+  },
+  "nekoma": {
+    "lat": 37.58575,
+    "lng": 140.03347,
+    "matchedName": "星野リゾート アルツ磐梯"
+  },
+  "inawashiro": {
+    "lat": 37.58139,
+    "lng": 140.0925,
+    "matchedName": "猪苗代スキー場"
+  },
+  "listel": {
+    "lat": 37.54306,
+    "lng": 140.14972,
+    "matchedName": "リステルスキーファンタジア"
+  },
+  "minowa": {
+    "lat": 37.651,
+    "lng": 140.25943,
+    "matchedName": "箕輪スキー場"
+  },
+  "numajiri": {
+    "lat": 37.62361,
+    "lng": 140.23056,
+    "matchedName": "沼尻スキー場"
+  },
+  "grandeco": {
+    "lat": 37.70833,
+    "lng": 140.125,
+    "matchedName": "グランデコスノーリゾート"
+  },
+  "urabandai": {
+    "lat": 37.62902,
+    "lng": 140.06834,
+    "matchedName": "裏磐梯スキー場"
+  },
+  "takatsue": {
+    "lat": 37.10944,
+    "lng": 139.61528,
+    "matchedName": "会津高原たかつえスキー場"
+  },
+  "daikura": {
+    "lat": 37.17944,
+    "lng": 139.63167,
+    "matchedName": "会津高原だいくらスキー場"
+  },
+  "takahata": {
+    "lat": 37.10075,
+    "lng": 139.44946,
+    "matchedName": "会津高原高畑スキー場"
+  },
+  "nango": {
+    "lat": 37.25972,
+    "lng": 139.55833,
+    "matchedName": "会津高原南郷スキー場"
+  },
+  "adatara": {
+    "lat": 37.62306,
+    "lng": 140.32222,
+    "matchedName": "あだたら高原スキー場"
+  },
+  "yeti": {
+    "lat": 35.3,
+    "lng": 138.76836,
+    "matchedName": "スノーパーク イエティ"
+  },
+  "zao-onsen": {
+    "lat": 38.16667,
+    "lng": 140.4175,
+    "matchedName": "山形蔵王温泉スキー場"
+  },
+  "tengendai": {
+    "lat": 37.77492,
+    "lng": 140.13497,
+    "matchedName": "天元台高原"
+  },
+  "jungle-jungle": {
+    "lat": 38.43637,
+    "lng": 140.54432,
+    "matchedName": "黒伏高原スノーパーク　ジャングル・ジャングル"
+  },
+  "zao-liza": {
+    "lat": 38.12401,
+    "lng": 140.41138,
+    "matchedName": "蔵王ライザワールド"
+  },
+  "appi-kogen": {
+    "lat": 39.99444,
+    "lng": 140.96417,
+    "matchedName": "安比高原スキー場"
+  },
+  "shizukuishi": {
+    "lat": 39.78556,
+    "lng": 140.90833,
+    "matchedName": "雫石スキー場"
+  },
+  "geto-kogen": {
+    "lat": 39.23611,
+    "lng": 140.89861,
+    "matchedName": "夏油高原スキー場"
+  },
+  "hachimantai-panorama": {
+    "lat": 39.89432,
+    "lng": 140.97501,
+    "matchedName": "八幡平マウンテンホテル"
+  },
+  "hachimantai-shimokura": {
+    "lat": 39.89936,
+    "lng": 140.95764,
+    "matchedName": "八幡平リゾート 下倉スキー場"
+  },
+  "amihari-onsen": {
+    "lat": 39.82772,
+    "lng": 140.93571,
+    "matchedName": "網張温泉スキー場"
+  },
+  "iwate-kogen": {
+    "lat": 39.82254,
+    "lng": 140.96556,
+    "matchedName": "岩手高原スノーパーク"
+  },
+  "miyagi-zao-eboshi": {
+    "lat": 38.12604,
+    "lng": 140.52862,
+    "matchedName": "えぼしリゾート"
+  },
+  "zao-sumikawa": {
+    "lat": 38.13114,
+    "lng": 140.47781,
+    "matchedName": "マウンテンフィールド宮城蔵王すみかわスノーパーク"
+  },
+  "tazawako": {
+    "lat": 39.76111,
+    "lng": 140.76667,
+    "matchedName": "たざわ湖スキー場"
+  },
+  "moriyoshizan-ani": {
+    "lat": 39.96477,
+    "lng": 140.50865,
+    "matchedName": "森吉山阿仁スキー場"
+  }
+}
