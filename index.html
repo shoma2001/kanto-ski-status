@@ -20,6 +20,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-27Y1KFSGFH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-27Y1KFSGFH');
+  </script>
   <style>
     :root {
       --bg: #f7f9fc;
@@ -3214,7 +3222,7 @@
           オープン情報・積雪量の修正連絡、ほしい機能のリクエスト、表示の不具合などのフィードバックを受け付けています。
         </p>
         <div class="footer-feedback-actions">
-          <a id="feedback-form-link" class="footer-feedback-btn" href="#feedback-form-note">
+          <a id="feedback-form-link" class="footer-feedback-btn" href="#feedback-form-note" data-outbound-type="feedback_form">
             <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
             <span>情報修正・機能リクエストを送る</span>
           </a>
@@ -3267,6 +3275,16 @@
     const FAVORITES_STORAGE_KEY = "tokyo_ski_resorts_favorites_v1";
     const SNAPSHOT_STORAGE_KEY = "tokyo_ski_resorts_snapshot_v1";
     const RESORTS_DATA_URL = "./resorts.json";
+
+    function trackEvent(eventName, params) {
+      try {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", eventName, params || {});
+        }
+      } catch (e) {
+        // Ignore analytics errors when blocked by ad blockers or offline
+      }
+    }
 
     const STATUS_META = {
       full: { label: "全面滑走可", className: "status-full", rank: 1 },
@@ -3861,11 +3879,12 @@
     }
 
     function renderUtilityLinks(resort) {
+      const rid = escapeHtml(resort.id);
       return `
         <div class="utility-links" aria-label="天気・ライブカメラ・経路の確認リンク">
-          <a class="utility-link" href="${escapeHtml(getWeatherSearchUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("sun", "ui-icon-sm")}<span>天気予報</span></a>
-          <a class="utility-link" href="${escapeHtml(getLivecamSearchUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("camera", "ui-icon-sm")}<span>ライブカメラ</span></a>
-          <a class="utility-link" href="${escapeHtml(getGoogleMapsUrl(resort))}" target="_blank" rel="noopener noreferrer">${iconSvg("mapPin", "ui-icon-sm")}<span>経路・マップ</span></a>
+          <a class="utility-link" href="${escapeHtml(getWeatherSearchUrl(resort))}" target="_blank" rel="noopener noreferrer" data-outbound-type="weather" data-resort-id="${rid}">${iconSvg("sun", "ui-icon-sm")}<span>天気予報</span></a>
+          <a class="utility-link" href="${escapeHtml(getLivecamSearchUrl(resort))}" target="_blank" rel="noopener noreferrer" data-outbound-type="livecam" data-resort-id="${rid}">${iconSvg("camera", "ui-icon-sm")}<span>ライブカメラ</span></a>
+          <a class="utility-link" href="${escapeHtml(getGoogleMapsUrl(resort))}" target="_blank" rel="noopener noreferrer" data-outbound-type="google_maps" data-resort-id="${rid}">${iconSvg("mapPin", "ui-icon-sm")}<span>経路・マップ</span></a>
         </div>
       `;
     }
@@ -3960,6 +3979,7 @@
       const copied = await copyTextToClipboard(text);
 
       if (copied) {
+        trackEvent("compare_copy", { count: selected.length });
         const btn = document.getElementById("compare-copy-btn");
         if (compareCopyResetTimer) clearTimeout(compareCopyResetTimer);
         btn.textContent = "コピーしました！";
@@ -4179,6 +4199,7 @@
       const shareUrl = buildShareableUrl();
       const copied = await copyTextToClipboard(shareUrl);
       if (copied) {
+        trackEvent("share_url_copy", {});
         const btn = document.getElementById("copy-url-btn");
         if (!btn) return;
         const labelEl = btn.querySelector(".btn-label");
@@ -4318,7 +4339,7 @@
     function renderCourseMapLink(resort) {
       if (resort.courseMapUrl) {
         return `
-          <a class="map-link" href="${escapeHtml(resort.courseMapUrl)}" target="_blank" rel="noopener noreferrer">
+          <a class="map-link" href="${escapeHtml(resort.courseMapUrl)}" target="_blank" rel="noopener noreferrer" data-outbound-type="course_map" data-resort-id="${escapeHtml(resort.id)}">
             コースマップ ↗
           </a>
         `;
@@ -4611,7 +4632,7 @@
       const linkCells = selected.map((r) => `
         <td>
           <div class="compare-links-col">
-            <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+            <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer" data-outbound-type="official" data-resort-id="${escapeHtml(r.id)}">
               公式ゲレンデ情報 ↗
             </a>
             ${renderCourseMapLink(r)}
@@ -4645,6 +4666,7 @@
       overlay.hidden = false;
       overlay.classList.add("is-open");
       document.body.style.overflow = "hidden";
+      trackEvent("compare_open", { count: state.compareIds.length });
     }
 
     function closeCompareModal() {
@@ -4839,7 +4861,7 @@
                   <span class="checked-at">取得：${escapeHtml(r.checkedAt)}</span>
                 </div>
                 <div class="card-links">
-                  <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+                  <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer" data-outbound-type="official" data-resort-id="${escapeHtml(r.id)}">
                     公式ゲレンデ情報 ↗
                   </a>
                   ${renderCourseMapLink(r)}
@@ -4888,7 +4910,7 @@
                   </div>
                   <div class="table-detail-footer">
                     <div class="table-detail-primary-links">
-                      <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer">
+                      <a class="official-link" href="${escapeHtml(r.officialUrl)}" target="_blank" rel="noopener noreferrer" data-outbound-type="official" data-resort-id="${escapeHtml(r.id)}">
                         公式ゲレンデ情報 ↗
                       </a>
                       ${renderCourseMapLink(r)}
@@ -4953,6 +4975,11 @@
         state.expandedTableIds.delete(id);
       } else {
         state.expandedTableIds.add(id);
+        const resort = RESORT_BY_ID.get(id);
+        trackEvent("resort_detail_toggle", {
+          resort_id: id,
+          resort_name: resort ? resort.name : ""
+        });
       }
       renderAll();
     }
@@ -5020,11 +5047,13 @@
       const homeTrigger = document.getElementById("hero-home-trigger");
       if (homeTrigger) {
         homeTrigger.addEventListener("click", () => {
+          trackEvent("logo_reset", {});
           resetToHome();
         });
         homeTrigger.addEventListener("keydown", (e) => {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
+            trackEvent("logo_reset", {});
             resetToHome();
           }
         });
@@ -5033,6 +5062,7 @@
       document.getElementById("filter-presets").addEventListener("click", (e) => {
         const btn = e.target.closest(".preset-btn[data-preset]");
         if (!btn) return;
+        trackEvent("preset_select", { preset_id: btn.dataset.preset });
         applyScenePreset(btn.dataset.preset);
       });
 
@@ -5060,6 +5090,7 @@
         if (key in state.quick) {
           state.quick[key] = !state.quick[key];
           state.activePreset = null;
+          trackEvent("filter_change", { group: "quick", value: key });
           syncFilterUI();
           renderAll();
         }
@@ -5077,6 +5108,7 @@
           state.areas.add(val);
         }
         state.activePreset = null;
+        trackEvent("filter_change", { group: "area", value: val });
         syncFilterUI();
         renderAll();
       });
@@ -5096,6 +5128,7 @@
           }
         }
         state.activePreset = null;
+        trackEvent("filter_change", { group: "status", value: val });
         syncFilterUI();
         renderAll();
       });
@@ -5112,6 +5145,7 @@
           state.accesses.add(val);
         }
         state.activePreset = null;
+        trackEvent("filter_change", { group: "access", value: val });
         syncFilterUI();
         renderAll();
       });
@@ -5133,6 +5167,7 @@
           }
         }
         state.activePreset = null;
+        trackEvent("filter_change", { group: "departure", value: val });
         syncFilterUI();
         renderAll();
       });
@@ -5152,6 +5187,7 @@
           state.statuses.delete("prep");
         }
         state.activePreset = null;
+        trackEvent("filter_change", { group: "hide_prep", value: state.hidePrep ? "on" : "off" });
         syncFilterUI();
         renderAll();
       });
@@ -5167,6 +5203,7 @@
             }
           }
           state.activePreset = null;
+          trackEvent("filter_change", { group: "status", value: s });
           syncFilterUI();
           renderAll();
         });
@@ -5176,6 +5213,7 @@
         if (state.view === "card") return;
         state.view = "card";
         state.viewExplicit = true;
+        trackEvent("view_mode_change", { mode: "card" });
         syncFilterUI();
         renderAll();
       });
@@ -5184,6 +5222,7 @@
         if (state.view === "table") return;
         state.view = "table";
         state.viewExplicit = true;
+        trackEvent("view_mode_change", { mode: "table" });
         syncFilterUI();
         renderAll();
       });
@@ -5199,6 +5238,22 @@
       document.getElementById("reset-filters").addEventListener("click", resetAllFilters);
       document.getElementById("empty-reset-btn").addEventListener("click", resetAllFilters);
 
+      // Track outbound clicks (official HP, course map, weather, livecam, Google Maps, feedback form)
+      document.addEventListener("click", (e) => {
+        const link = e.target.closest("a[data-outbound-type]");
+        if (!link) return;
+        const href = link.getAttribute("href") || "";
+        if (!href.startsWith("http")) return;
+        const linkType = link.dataset.outboundType || "external";
+        const rid = link.dataset.resortId || "";
+        const resort = rid ? RESORT_BY_ID.get(rid) : null;
+        trackEvent("outbound_click", {
+          link_type: linkType,
+          resort_id: rid,
+          resort_name: resort ? resort.name : ""
+        });
+      });
+
       // Track card <details> open state across re-renders (capture phase because toggle doesn't bubble)
       document.getElementById("cards-grid").addEventListener("toggle", (e) => {
         const det = e.target;
@@ -5206,6 +5261,11 @@
         const id = det.dataset.cardDetails;
         if (det.open) {
           state.expandedCardIds.add(id);
+          const resort = RESORT_BY_ID.get(id);
+          trackEvent("resort_detail_toggle", {
+            resort_id: id,
+            resort_name: resort ? resort.name : ""
+          });
         } else {
           state.expandedCardIds.delete(id);
         }
