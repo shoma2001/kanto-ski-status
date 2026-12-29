@@ -11,12 +11,12 @@ on:
       max_grounding:
         description: "Google検索グラウンディング補完の上限件数"
         required: false
-        default: "5"
+        default: "30"
         type: string
-  # 定期実行（毎日 日本時間 8:30 = UTC 23:30 / 17:30 = UTC 08:30）
+  # 定期実行（毎日 日本時間 9:30 = UTC 00:30 / 13:30 = UTC 04:30）
   schedule:
-    - cron: '30 23 * * *'
-    - cron: '30 8 * * *'
+    - cron: '30 0 * * *'
+    - cron: '30 4 * * *'
 
 permissions:
   contents: write
@@ -47,7 +47,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           TEST_LIMIT: ${{ github.event.inputs.test_limit || '0' }}
-          MAX_GROUNDING_FALLBACKS: ${{ github.event.inputs.max_grounding || '15' }}
+          MAX_GROUNDING_FALLBACKS: ${{ github.event.inputs.max_grounding || '30' }}
         run: python scripts/update_resorts.py
 
       - name: Commit and push updated data
