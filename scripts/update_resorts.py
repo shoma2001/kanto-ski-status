@@ -794,6 +794,24 @@ def validate_and_apply_update(
     # 8. Strict cross-field consistency normalization
     cur_status = updated.get("status")
     cur_open = updated.get("openCourses")
+    cur_courses_str_pre = str(updated.get("courses") or "").strip()
+    cur_note_str = str(updated.get("slopeNote") or "").strip()
+
+    # 8a-0. Rescue stale prep status if courses/slopeNote clearly prove open operation
+    if cur_status == "prep":
+        lead_c = extract_leading_course_count(cur_courses_str_pre)
+        note_proves_open = bool(
+            cur_note_str
+            and OPEN_EVIDENCE_RE.search(cur_note_str)
+            and not TRUE_PREP_EVIDENCE_RE.search(cur_note_str)
+        )
+        if (lead_c is not None and lead_c > 0) or note_proves_open:
+            updated["status"] = "partial"
+            cur_status = "partial"
+            if (cur_open in (0, None)) and lead_c is not None and lead_c > 0:
+                updated["openCourses"] = lead_c
+                cur_open = lead_c
+            warnings.append(f"{existing['id']}: rescued stale prep->partial from courses/slopeNote")
 
     # 8a. Never leave stale openCourses == 0 when resort is partial/full
     if cur_status in ("partial", "full") and cur_open == 0:
@@ -864,6 +882,22 @@ def normalize_existing_resort(resort: dict[str, Any]) -> tuple[dict[str, Any], l
     total_courses = fixed.get("totalCourses")
     open_c = fixed.get("openCourses")
     courses_str = str(fixed.get("courses") or "").strip()
+    note_str = str(fixed.get("slopeNote") or "").strip()
+
+    if status == "prep":
+        lead_c = extract_leading_course_count(courses_str)
+        note_proves_open = bool(
+            note_str
+            and OPEN_EVIDENCE_RE.search(note_str)
+            and not TRUE_PREP_EVIDENCE_RE.search(note_str)
+        )
+        if (lead_c is not None and lead_c > 0) or note_proves_open:
+            fixed["status"] = "partial"
+            status = "partial"
+            if (open_c in (0, None)) and lead_c is not None and lead_c > 0:
+                fixed["openCourses"] = lead_c
+                open_c = lead_c
+            fixes.append(f"{fixed['id']}: rescued stale prep->partial")
 
     if status in ("partial", "full") and open_c == 0:
         fixed["openCourses"] = None
