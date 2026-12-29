@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026年12月29日 09:00",
+  "fetchedAt": "2026年12月29日 14:08",
   "resorts": [
     {
       "id": "gala-yuzawa",
@@ -7,15 +7,15 @@
       "pref": "新潟",
       "subArea": "湯沢",
       "status": "partial",
-      "snowDepth": "45cm",
-      "snowCm": 45,
-      "courses": "0 / 16コース（全コース滑走不可）",
+      "snowDepth": "40cm",
+      "snowCm": 40,
+      "courses": "4 / 12コース",
       "openCourses": 4,
       "totalCourses": 16,
       "distance": "未発表／公式要確認",
       "distanceM": -1,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "中央エリア4コースおよび雪あそびパークを営業中。コース幅が狭い箇所や地形による段差、地面露出箇所があるため滑走にご注意ください。",
+      "slopeNote": "中央エリア4コースおよび雪あそびパークがオープン中。運行リフトはゴンドラ「ディリジャンス」、ペアリフト「フェートン」「コーチ」、クワッドリフト「バルーシュ」「ソーシャブル」。積雪不足のためコース幅が狭い箇所や地面の露出にご注意ください。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -37,24 +37,24 @@
       ],
       "officialUrl": "https://gala.co.jp/winter/",
       "courseMapUrl": "https://gala.co.jp/winter/gelande/",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": -0.6,
-          "tempMin": -4.2,
-          "snowfallCm": 15.4
+          "tempMax": -1.2,
+          "tempMin": -3.8,
+          "snowfallCm": 9.2
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
-          "tempMax": -2.9,
-          "tempMin": -5.0,
-          "snowfallCm": 19.2
+          "tempMax": -3.0,
+          "tempMin": -5.4,
+          "snowfallCm": 19.9
         },
-        "snowfall2dCm": 34.6,
+        "snowfall2dCm": 29.1,
         "snowfallPast2dCm": 2.5,
         "daily": [
           {
@@ -80,25 +80,25 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -0.6,
-            "tempMin": -4.2,
-            "snowfallCm": 15.4
+            "tempMax": -1.2,
+            "tempMin": -3.8,
+            "snowfallCm": 9.2
           },
           {
             "date": "2026-12-30",
             "offsetDays": 1,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -2.9,
-            "tempMin": -5.0,
-            "snowfallCm": 19.2
+            "tempMax": -3.0,
+            "tempMin": -5.4,
+            "snowfallCm": 19.9
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 5.8,
+            "weatherCode": 61,
+            "tempMax": 5.7,
             "tempMin": -3.3,
             "snowfallCm": 0.0
           },
@@ -107,37 +107,40 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 2.2,
-            "tempMin": -7.5,
-            "snowfallCm": 20.7
+            "tempMax": 5.3,
+            "tempMin": -7.9,
+            "snowfallCm": 27.3
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 85,
-            "tempMax": -4.1,
-            "tempMin": -8.9,
-            "snowfallCm": 9.2
+            "tempMax": -3.6,
+            "tempMin": -9.4,
+            "snowfallCm": 8.7
           }
         ]
-      }
+      },
+      "totalLifts": 9,
+      "openLifts": 5,
+      "lifts": "5 / 9基"
     },
     {
       "id": "kandatsu",
       "name": "神立スノーリゾート",
       "pref": "新潟",
       "subArea": "湯沢",
-      "status": "prep",
+      "status": "partial",
       "snowDepth": "30 cm",
       "snowCm": 30,
-      "courses": "0 / 16コース",
-      "openCourses": 0,
+      "courses": "5 / 16コース",
+      "openCourses": 5,
       "totalCourses": 16,
       "distance": "未発表／公式要確認",
       "distanceM": -1,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "27日（日）にシーズンオープンしたが、本日のコース営業は0/16コース（準備中・リフト0/5）。",
+      "slopeNote": "Aリフト・Cリフト運行中。プロキオン、ポルックス、ベガ、ポラリス、レグルスの5コースが滑走可能（一部コース・リフトは運休中）。雪質は湿雪。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -159,24 +162,24 @@
       ],
       "officialUrl": "https://www.kandatsu.com/",
       "courseMapUrl": "https://www.kandatsu.com/course-guide/",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": 2.7,
-          "tempMin": -1.2,
-          "snowfallCm": 10.6
+          "tempMax": 2.0,
+          "tempMin": -1.0,
+          "snowfallCm": 5.7
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
           "tempMax": 0.0,
-          "tempMin": -2.0,
-          "snowfallCm": 18.7
+          "tempMin": -3.2,
+          "snowfallCm": 18.4
         },
-        "snowfall2dCm": 29.3,
+        "snowfall2dCm": 24.1,
         "snowfallPast2dCm": 2.0,
         "daily": [
           {
@@ -202,9 +205,9 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 2.7,
-            "tempMin": -1.2,
-            "snowfallCm": 10.6
+            "tempMax": 2.0,
+            "tempMin": -1.0,
+            "snowfallCm": 5.7
           },
           {
             "date": "2026-12-30",
@@ -212,16 +215,16 @@
             "isPast": false,
             "weatherCode": 75,
             "tempMax": 0.0,
-            "tempMin": -2.0,
-            "snowfallCm": 18.7
+            "tempMin": -3.2,
+            "snowfallCm": 18.4
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 7.5,
-            "tempMin": -1.0,
+            "weatherCode": 61,
+            "tempMax": 8.3,
+            "tempMin": -1.4,
             "snowfallCm": 0.0
           },
           {
@@ -229,21 +232,24 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 4.8,
-            "tempMin": -3.4,
-            "snowfallCm": 21.6
+            "tempMax": 7.7,
+            "tempMin": -3.6,
+            "snowfallCm": 15.5
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 86,
-            "tempMax": -0.2,
-            "tempMin": -3.8,
-            "snowfallCm": 15.5
+            "tempMax": 0.3,
+            "tempMin": -4.4,
+            "snowfallCm": 13.9
           }
         ]
-      }
+      },
+      "totalLifts": 5,
+      "openLifts": 2,
+      "lifts": "2 / 5基"
     },
     {
       "id": "naeba",
@@ -251,15 +257,15 @@
       "pref": "新潟",
       "subArea": "湯沢・苗場",
       "status": "partial",
-      "snowDepth": "40cm",
+      "snowDepth": "山頂40cm 山麓20cm",
       "snowCm": 40,
-      "courses": "一部 / 24コース",
-      "openCourses": 2,
+      "courses": "3 / 24コース",
+      "openCourses": 3,
       "totalCourses": 24,
       "distance": "4000m",
       "distanceM": 4000,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "積雪少なめのため一部コースのみ営業中。J1筍平ゲレンデや第4高速・第4ロマンスリフト周辺などで滑走可能（ブッシュ注意）。",
+      "slopeNote": "現在積雪量が少なく一部滑走可能。プリンス第2ゴンドラ、ドラゴンドラ、第4高速リフト、第4ロマンスリフト、筍平ロマンスリフトなどが運行中（状況により変更あり）。雪質は圧雪、山頂積雪40cm。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -281,24 +287,24 @@
       ],
       "officialUrl": "https://www.princehotels.co.jp/ski/naeba/",
       "courseMapUrl": "https://www.princehotels.co.jp/ski/naeba/gelande.html",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": -1.5,
-          "tempMin": -5.2,
-          "snowfallCm": 11.8
+          "tempMax": -0.6,
+          "tempMin": -5.6,
+          "snowfallCm": 6.6
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
-          "tempMax": -3.6,
-          "tempMin": -5.8,
-          "snowfallCm": 14.9
+          "tempMax": -4.1,
+          "tempMin": -6.1,
+          "snowfallCm": 18.3
         },
-        "snowfall2dCm": 26.7,
+        "snowfall2dCm": 24.9,
         "snowfallPast2dCm": 1.5,
         "daily": [
           {
@@ -324,48 +330,51 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -1.5,
-            "tempMin": -5.2,
-            "snowfallCm": 11.8
+            "tempMax": -0.6,
+            "tempMin": -5.6,
+            "snowfallCm": 6.6
           },
           {
             "date": "2026-12-30",
             "offsetDays": 1,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -3.6,
-            "tempMin": -5.8,
-            "snowfallCm": 14.9
+            "tempMax": -4.1,
+            "tempMin": -6.1,
+            "snowfallCm": 18.3
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 71,
-            "tempMax": 4.5,
-            "tempMin": -4.8,
-            "snowfallCm": 0.4
+            "weatherCode": 73,
+            "tempMax": 2.9,
+            "tempMin": -4.3,
+            "snowfallCm": 0.8
           },
           {
             "date": "2027-01-01",
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 2.4,
-            "tempMin": -8.4,
-            "snowfallCm": 24.9
+            "tempMax": 3.5,
+            "tempMin": -8.6,
+            "snowfallCm": 24.0
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 85,
-            "tempMax": -4.9,
-            "tempMin": -8.8,
-            "snowfallCm": 10.5
+            "tempMax": -4.6,
+            "tempMin": -9.1,
+            "snowfallCm": 10.3
           }
         ]
-      }
+      },
+      "totalLifts": 12,
+      "openLifts": 4,
+      "lifts": "4 / 12基"
     },
     {
       "id": "ishiuchi-maruyama",
@@ -373,15 +382,15 @@
       "pref": "新潟",
       "subArea": "南魚沼",
       "status": "partial",
-      "snowDepth": "45センチ(中腹)",
+      "snowDepth": "中腹45cm",
       "snowCm": 45,
       "courses": "8 / 23コース",
       "openCourses": 8,
       "totalCourses": 23,
-      "distance": "未発表／公式要確認",
-      "distanceM": -1,
+      "distance": "1,000m",
+      "distanceM": 1000,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "天候は雪、昨晩からの降雪は0cm。リフト・ゴンドラ7本、ゴンドラ降り場より上部8コースがOPEN予定。",
+      "slopeNote": "ゴンドラ降り場より上部8コース、リフト6本が営業中。昨晩からの降雪は0cm、積雪は中腹45cm。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -403,24 +412,24 @@
       ],
       "officialUrl": "https://ishiuchi.or.jp/",
       "courseMapUrl": "https://ishiuchi.or.jp/winter/course/",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": 3.5,
-          "tempMin": -1.2,
-          "snowfallCm": 7.8
+          "tempMax": 2.0,
+          "tempMin": -1.0,
+          "snowfallCm": 6.0
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
-          "tempMax": 0.0,
-          "tempMin": -2.6,
-          "snowfallCm": 17.2
+          "tempMax": 0.6,
+          "tempMin": -3.1,
+          "snowfallCm": 15.3
         },
-        "snowfall2dCm": 25.0,
+        "snowfall2dCm": 21.3,
         "snowfallPast2dCm": 2.5,
         "daily": [
           {
@@ -446,26 +455,26 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 3.5,
-            "tempMin": -1.2,
-            "snowfallCm": 7.8
+            "tempMax": 2.0,
+            "tempMin": -1.0,
+            "snowfallCm": 6.0
           },
           {
             "date": "2026-12-30",
             "offsetDays": 1,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 0.0,
-            "tempMin": -2.6,
-            "snowfallCm": 17.2
+            "tempMax": 0.6,
+            "tempMin": -3.1,
+            "snowfallCm": 15.3
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 7.9,
-            "tempMin": -1.9,
+            "weatherCode": 53,
+            "tempMax": 9.0,
+            "tempMin": -0.8,
             "snowfallCm": 0.0
           },
           {
@@ -473,21 +482,24 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 4.9,
-            "tempMin": -3.3,
-            "snowfallCm": 21.6
+            "tempMax": 7.8,
+            "tempMin": -3.5,
+            "snowfallCm": 15.6
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 86,
-            "tempMax": -0.1,
-            "tempMin": -3.7,
-            "snowfallCm": 15.5
+            "tempMax": 0.4,
+            "tempMin": -4.3,
+            "snowfallCm": 13.9
           }
         ]
-      }
+      },
+      "totalLifts": 12,
+      "openLifts": 6,
+      "lifts": "6 / 12基"
     },
     {
       "id": "kagura",
@@ -497,13 +509,13 @@
       "status": "partial",
       "snowDepth": "約80cm",
       "snowCm": 80,
-      "courses": "32",
+      "courses": "1コース",
       "openCourses": 1,
       "totalCourses": 32,
-      "distance": "約1500m",
+      "distance": "1,500m",
       "distanceM": 1500,
       "courseWidth": "30m",
-      "slopeNote": "かぐらエリアの一部と田代エリアが営業中。積雪不足のためコース幅が狭く、ブッシュや地面露出箇所があるため滑走時は注意が必要です。",
+      "slopeNote": "かぐらエリア・みつまたエリアは営業中（田代エリアは12月28日より営業開始）。かぐらメインゲレンデ（約1,500m）が滑走可能。積雪不足のため一部ブッシュや地面の露出個所あり注意。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -525,24 +537,24 @@
       ],
       "officialUrl": "https://www.princehotels.co.jp/ski/kagura/",
       "courseMapUrl": "https://www.princehotels.co.jp/ski/kagura/gelande.html",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": -6.6,
-          "tempMin": -9.6,
-          "snowfallCm": 14.6
+          "tempMax": -6.1,
+          "tempMin": -9.0,
+          "snowfallCm": 10.1
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
-          "tempMax": -8.5,
-          "tempMin": -10.7,
-          "snowfallCm": 13.9
+          "tempMax": -8.6,
+          "tempMin": -11.0,
+          "snowfallCm": 18.7
         },
-        "snowfall2dCm": 28.5,
+        "snowfall2dCm": 28.8,
         "snowfallPast2dCm": 2.4,
         "daily": [
           {
@@ -568,45 +580,45 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -6.6,
-            "tempMin": -9.6,
-            "snowfallCm": 14.6
+            "tempMax": -6.1,
+            "tempMin": -9.0,
+            "snowfallCm": 10.1
           },
           {
             "date": "2026-12-30",
             "offsetDays": 1,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -8.5,
-            "tempMin": -10.7,
-            "snowfallCm": 13.9
+            "tempMax": -8.6,
+            "tempMin": -11.0,
+            "snowfallCm": 18.7
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 73,
-            "tempMax": -0.0,
-            "tempMin": -9.6,
-            "snowfallCm": 0.8
+            "weatherCode": 75,
+            "tempMax": 0.5,
+            "tempMin": -8.6,
+            "snowfallCm": 4.1
           },
           {
             "date": "2027-01-01",
             "offsetDays": 3,
             "isPast": false,
-            "weatherCode": 95,
-            "tempMax": -1.8,
-            "tempMin": -15.6,
-            "snowfallCm": 20.4
+            "weatherCode": 75,
+            "tempMax": 1.3,
+            "tempMin": -15.3,
+            "snowfallCm": 31.1
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 73,
-            "tempMax": -11.1,
-            "tempMin": -16.1,
-            "snowfallCm": 9.1
+            "tempMax": -10.9,
+            "tempMin": -16.4,
+            "snowfallCm": 9.6
           }
         ]
       }
@@ -619,13 +631,13 @@
       "status": "partial",
       "snowDepth": "20cm",
       "snowCm": 20,
-      "courses": "16 / 16コース",
+      "courses": "3 / 16コース",
       "openCourses": 3,
       "totalCourses": 16,
       "distance": "未発表／公式要確認",
       "distanceM": -1,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "12月27日より今季営業を開始。現在の営業リフトは第2・第3・スノーエスカレーター、滑走可能コースはスマイル・ジョイフル・エンゼルゲレンデの一部。",
+      "slopeNote": "積雪不足によるオープン延期を経て12月27日より今季営業開始。積雪20cmで一部滑走可能。営業リフトは第2リフト、第3リフト、100mスノーエスカレーター。滑走可能コースはスマイルコース、ジョイフルコース、エンゼルゲレンデ。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -647,24 +659,24 @@
       ],
       "officialUrl": "https://www.yuzawa-nakazato.com/winter/",
       "courseMapUrl": "https://www.yuzawa-nakazato.com/winter/gerende/course/",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": 2.7,
-          "tempMin": -1.2,
-          "snowfallCm": 10.6
+          "tempMax": 2.0,
+          "tempMin": -1.0,
+          "snowfallCm": 5.7
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
           "tempMax": 0.0,
-          "tempMin": -2.0,
-          "snowfallCm": 18.7
+          "tempMin": -3.2,
+          "snowfallCm": 18.4
         },
-        "snowfall2dCm": 29.3,
+        "snowfall2dCm": 24.1,
         "snowfallPast2dCm": 2.0,
         "daily": [
           {
@@ -690,9 +702,9 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 2.7,
-            "tempMin": -1.2,
-            "snowfallCm": 10.6
+            "tempMax": 2.0,
+            "tempMin": -1.0,
+            "snowfallCm": 5.7
           },
           {
             "date": "2026-12-30",
@@ -700,16 +712,16 @@
             "isPast": false,
             "weatherCode": 75,
             "tempMax": 0.0,
-            "tempMin": -2.0,
-            "snowfallCm": 18.7
+            "tempMin": -3.2,
+            "snowfallCm": 18.4
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 7.5,
-            "tempMin": -1.0,
+            "weatherCode": 61,
+            "tempMax": 8.3,
+            "tempMin": -1.4,
             "snowfallCm": 0.0
           },
           {
@@ -717,21 +729,22 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 4.8,
-            "tempMin": -3.4,
-            "snowfallCm": 21.6
+            "tempMax": 7.7,
+            "tempMin": -3.6,
+            "snowfallCm": 15.5
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 86,
-            "tempMax": -0.2,
-            "tempMin": -3.8,
-            "snowfallCm": 15.5
+            "tempMax": 0.3,
+            "tempMin": -4.4,
+            "snowfallCm": 13.9
           }
         ]
-      }
+      },
+      "totalLifts": 6
     },
     {
       "id": "iwappara",
@@ -739,15 +752,15 @@
       "pref": "新潟",
       "subArea": "湯沢",
       "status": "partial",
-      "snowDepth": "15 cm",
+      "snowDepth": "15cm",
       "snowCm": 15,
-      "courses": "0 / 20コース",
-      "openCourses": 0,
+      "courses": "一部 / 20コース",
+      "openCourses": null,
       "totalCourses": 20,
       "distance": "未発表／公式要確認",
       "distanceM": -1,
-      "courseWidth": "最大幅200m",
-      "slopeNote": "12月28日、中腹エリアにてシーズンオープン。最大幅200mのメインバーン等をそなえる。",
+      "courseWidth": "最大200m",
+      "slopeNote": "12月28日より中腹エリアにてシーズンオープン。積雪15cm。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -769,24 +782,24 @@
       ],
       "officialUrl": "https://iwa-ppara.com/",
       "courseMapUrl": "https://iwa-ppara.com/gelande/",
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": 2.1,
-          "tempMin": -1.7,
-          "snowfallCm": 12.9
+          "tempMax": 1.1,
+          "tempMin": -1.6,
+          "snowfallCm": 5.8
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
-          "tempMax": -0.5,
-          "tempMin": -2.1,
-          "snowfallCm": 20.2
+          "tempMax": -0.2,
+          "tempMin": -2.3,
+          "snowfallCm": 19.5
         },
-        "snowfall2dCm": 33.1,
+        "snowfall2dCm": 25.3,
         "snowfallPast2dCm": 1.6,
         "daily": [
           {
@@ -812,26 +825,26 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 2.1,
-            "tempMin": -1.7,
-            "snowfallCm": 12.9
+            "tempMax": 1.1,
+            "tempMin": -1.6,
+            "snowfallCm": 5.8
           },
           {
             "date": "2026-12-30",
             "offsetDays": 1,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": -0.5,
-            "tempMin": -2.1,
-            "snowfallCm": 20.2
+            "tempMax": -0.2,
+            "tempMin": -2.3,
+            "snowfallCm": 19.5
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 7.4,
-            "tempMin": -0.5,
+            "weatherCode": 61,
+            "tempMax": 7.5,
+            "tempMin": -0.2,
             "snowfallCm": 0.0
           },
           {
@@ -839,21 +852,22 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 5.0,
+            "tempMax": 7.5,
             "tempMin": -4.4,
-            "snowfallCm": 22.8
+            "snowfallCm": 22.3
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 85,
-            "tempMax": -0.6,
-            "tempMin": -4.4,
-            "snowfallCm": 13.7
+            "tempMax": -0.2,
+            "tempMin": -4.5,
+            "snowfallCm": 12.7
           }
         ]
-      }
+      },
+      "totalLifts": 20
     },
     {
       "id": "yuzawa-kogen",
@@ -863,13 +877,13 @@
       "status": "partial",
       "snowDepth": "20cm",
       "snowCm": 20,
-      "courses": "1 / 8コース",
-      "openCourses": 1,
+      "courses": "2 / 8コース",
+      "openCourses": 2,
       "totalCourses": 8,
       "distance": "未発表／公式要確認",
       "distanceM": -1,
       "courseWidth": "未発表／公式要確認",
-      "slopeNote": "12月28日より一部滑走可能で営業開始。昨夜から10cm程降雪あり。積雪不足のためブッシュ露出の可能性あり。ゆきあそびパークはCLOSE。",
+      "slopeNote": "一部滑走可能にて営業中。昨夜から約10cmの降雪あり。積雪不足のため一部コースやゆきあそびパークはCLOSE。",
       "accessModes": [
         "bus",
         "shinkansen",
@@ -890,24 +904,24 @@
       ],
       "officialUrl": "https://www.yuzawakogen.com/",
       "courseMapUrl": null,
-      "checkedAt": "2026年12月29日 09:00",
+      "checkedAt": "2026年12月29日 14:08",
       "weather": {
-        "updatedAt": "2026年12月29日 09:00",
+        "updatedAt": "2026年12月29日 14:08",
         "today": {
           "date": "2026-12-29",
           "weatherCode": 75,
-          "tempMax": 1.3,
-          "tempMin": -2.6,
-          "snowfallCm": 13.4
+          "tempMax": 0.6,
+          "tempMin": -2.4,
+          "snowfallCm": 7.3
         },
         "tomorrow": {
           "date": "2026-12-30",
           "weatherCode": 75,
           "tempMax": -1.4,
-          "tempMin": -3.4,
-          "snowfallCm": 18.7
+          "tempMin": -4.7,
+          "snowfallCm": 18.4
         },
-        "snowfall2dCm": 32.1,
+        "snowfall2dCm": 25.7,
         "snowfallPast2dCm": 2.6,
         "daily": [
           {
@@ -933,9 +947,9 @@
             "offsetDays": 0,
             "isPast": false,
             "weatherCode": 75,
-            "tempMax": 1.3,
-            "tempMin": -2.6,
-            "snowfallCm": 13.4
+            "tempMax": 0.6,
+            "tempMin": -2.4,
+            "snowfallCm": 7.3
           },
           {
             "date": "2026-12-30",
@@ -943,16 +957,16 @@
             "isPast": false,
             "weatherCode": 75,
             "tempMax": -1.4,
-            "tempMin": -3.4,
-            "snowfallCm": 18.7
+            "tempMin": -4.7,
+            "snowfallCm": 18.4
           },
           {
             "date": "2026-12-31",
             "offsetDays": 2,
             "isPast": false,
-            "weatherCode": 51,
-            "tempMax": 7.1,
-            "tempMin": -2.4,
+            "weatherCode": 61,
+            "tempMax": 6.9,
+            "tempMin": -2.8,
             "snowfallCm": 0.0
           },
           {
@@ -960,21 +974,24 @@
             "offsetDays": 3,
             "isPast": false,
             "weatherCode": 95,
-            "tempMax": 3.7,
-            "tempMin": -6.0,
-            "snowfallCm": 23.9
+            "tempMax": 6.3,
+            "tempMin": -6.4,
+            "snowfallCm": 19.9
           },
           {
             "date": "2027-01-02",
             "offsetDays": 4,
             "isPast": false,
             "weatherCode": 85,
-            "tempMax": -2.6,
-            "tempMin": -7.4,
-            "snowfallCm": 9.2
+            "tempMax": -2.1,
+            "tempMin": -7.9,
+            "snowfallCm": 8.7
           }
         ]
-      }
+      },
+      "totalLifts": 6,
+      "openLifts": 3,
+      "lifts": "3 / 6基"
     },
     {
       "id": "naspa",
