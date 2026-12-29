@@ -698,7 +698,12 @@ def validate_and_apply_update(
 
     # 4. totalLifts, openLifts, lifts (additive schema; backward compatible)
     lifts_valid = False
-    if raw_total_lifts is not None:
+    raw_lifts = extracted.get("lifts")
+    has_lift_evidence = (
+        raw_open_lifts is not None
+        or (isinstance(raw_lifts, str) and raw_lifts.strip() not in ("", UNCONFIRMED))
+    )
+    if raw_total_lifts is not None and has_lift_evidence:
         if 1 <= raw_total_lifts <= 100:
             updated["totalLifts"] = raw_total_lifts
         else:
@@ -721,7 +726,6 @@ def validate_and_apply_update(
         else:
             warnings.append(f"{existing['id']}: invalid openLifts discarded")
 
-    raw_lifts = extracted.get("lifts")
     if isinstance(raw_lifts, str) and raw_lifts.strip():
         cleaned_lifts = raw_lifts.strip()
         is_zero_lifts_str = bool(re.match(r"^0\s*(?:/|基|本)", cleaned_lifts))
@@ -940,6 +944,9 @@ def needs_grounding_fallback(
             return True, 70
         if not has_courses and not has_snow:
             return True, 65
+        total_c = existing.get("totalCourses")
+        if raw_open == 1 and is_valid_int(total_c) and total_c >= 20 and not has_lifts:
+            return True, 62
         if not has_courses:
             return True, 50
         if not has_snow:
