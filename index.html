@@ -827,6 +827,15 @@
       color: var(--text-light);
     }
 
+    .metric-sub {
+      margin-top: 3px;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.3;
+      font-variant-numeric: tabular-nums;
+    }
+
     /* Course Progress Gauge */
     .course-gauge-box {
       background: var(--surface);
@@ -3200,7 +3209,7 @@
         <ul>
           <li>本ページの情報は <strong id="notes-updated-at">2026年12月26日 14:00時点</strong> の公式サイトおよび公開ゲレンデ情報をもとに作成しています。天候・降雪・強風等により当日中に変更される場合があります。</li>
           <li>公式サイト等で明記が確認できなかった項目（コース幅・一部の滑走可能距離・降雪待ち中の積雪量など）は推測で記載せず、<strong>「未発表／公式要確認」</strong>としています。</li>
-          <li><strong>「滑走満足度目安ゲージ（0〜100点）」</strong>は、準備中を0点とし、滑走可能なゲレンデについて開放コース数（配点40）・開放率（配点20）・積雪量（配点25）・滑走距離/コース幅（配点15）のうち取得できた項目だけで100点満点に正規化して算出しています（未発表項目は分母から除外して暫定算出し、開放本数が未発表の一部開放ゲレンデは暫定上限で調整）。また、滑走範囲メモにブッシュ・小石・岩・雪薄・狭い・一部規制等の記載がある場合は自動判定で -5〜-10点 の軽微な補正を行い「路面注意」を表示しています。</li>
+          <li><strong>「滑走満足度目安ゲージ（0〜100点）」</strong>は、準備中を0点とし、滑走可能なゲレンデについて開放コース数（配点40）・積雪量と新雪目安（配点25）・運行リフト数（配点15）・開放率（配点10）・滑走距離/コース幅（配点10）のうち取得できた項目から算出しています（未発表項目は分母から除外し、データが少ない場合は過度な高得点にならないよう暫定補正を行います）。また、滑走範囲メモにブッシュ・小石・岩・雪薄・狭い・一部規制等の記載がある場合は自動判定で -3〜-6点 の軽微な補正を行い「路面注意」を表示しています。</li>
           <li>お気に入り登録はお使いのブラウザ（localStorage）に自動保存されます。</li>
           <li><strong>関東発バスツアー</strong>は主要旅行会社（オリオンツアー・トラベルイン・トラベルロード・バス市場など）で定番設定されているスキー場を対象としています。運行日・空席・発着時間は各社サイトでご確認ください。</li>
           <li><strong>新幹線アクセス／新幹線ツアー</strong>は主に東京・上野・大宮駅発（新宿からはJR線で接続）が標準となります。駅からの無料送迎バスは事前予約制のスキー場もあるためご注意ください。</li>
@@ -3481,6 +3490,19 @@
       return Math.max(...matches.map((m) => parseFloat(m[1])));
     }
 
+    function getDisplayLifts(resort) {
+      if (typeof resort.lifts === "string" && resort.lifts.trim() && resort.lifts.trim() !== UNCONFIRMED) {
+        return resort.lifts.trim();
+      }
+      if (typeof resort.openLifts === "number" && resort.openLifts >= 0) {
+        if (typeof resort.totalLifts === "number" && resort.totalLifts > 0) {
+          return `${resort.openLifts} / ${resort.totalLifts}基`;
+        }
+        return `${resort.openLifts}基運行`;
+      }
+      return UNCONFIRMED;
+    }
+
     function detectSurfaceCautions(slopeNote) {
       const note = String(slopeNote || "");
       const reasons = [];
@@ -3489,7 +3511,7 @@
       if (/雪薄|雪の薄|薄雪|積雪薄|雪が薄/.test(note)) reasons.push("雪薄");
       if (/狭い/.test(note)) reasons.push("狭い箇所");
       if (/規制/.test(note)) reasons.push("一部規制");
-      const penalty = reasons.length >= 2 ? 10 : reasons.length === 1 ? 5 : 0;
+      const penalty = reasons.length >= 2 ? 6 : reasons.length === 1 ? 3 : 0;
       return { reasons, penalty };
     }
 
@@ -3517,20 +3539,23 @@
       const missing = [];
 
       // 1) Open courses absolute count (weight 40)
-      const hasOpenCount = typeof resort.openCourses === "number";
+      // Guard: treat openCourses <= 0 on an open resort as unknown rather than 0
+      const hasOpenCount = typeof resort.openCourses === "number" && resort.openCourses > 0;
       if (hasOpenCount) {
         const effCount = (resort.openCoursesMax && resort.openCoursesMax > resort.openCourses)
           ? (resort.openCourses + resort.openCoursesMax) / 2
           : resort.openCourses;
         let cPts = 0;
-        if (effCount >= 10) cPts = 40;
-        else if (effCount >= 8) cPts = 38;
-        else if (effCount >= 6) cPts = 35;
-        else if (effCount >= 5) cPts = 31;
-        else if (effCount >= 4) cPts = 27;
-        else if (effCount >= 3) cPts = 22;
-        else if (effCount >= 2) cPts = 16;
-        else if (effCount >= 1) cPts = 10;
+        if (effCount >= 15) cPts = 40;
+        else if (effCount >= 12) cPts = 38;
+        else if (effCount >= 10) cPts = 36;
+        else if (effCount >= 8) cPts = 33;
+        else if (effCount >= 6) cPts = 29;
+        else if (effCount >= 5) cPts = 26;
+        else if (effCount >= 4) cPts = 23;
+        else if (effCount >= 3) cPts = 19;
+        else if (effCount >= 2) cPts = 14;
+        else if (effCount >= 1) cPts = 9;
         earned += cPts;
         maxWeight += 40;
         const countLabel = (resort.openCoursesMax && resort.openCoursesMax > resort.openCourses)
@@ -3538,11 +3563,11 @@
           : `${resort.openCourses}本開放`;
         parts.push(countLabel);
 
-        // 2) Open rate (weight 20)
+        // 2) Open rate (weight 10: reduced so large resorts are not unfairly penalized)
         if (typeof resort.totalCourses === "number" && resort.totalCourses > 0) {
           const ratio = Math.min(1, effCount / resort.totalCourses);
-          earned += ratio * 20;
-          maxWeight += 20;
+          earned += ratio * 10;
+          maxWeight += 10;
           parts.push(`${Math.round(ratio * 100)}%`);
         } else {
           missing.push("開放率");
@@ -3551,31 +3576,61 @@
         missing.push("開放本数");
       }
 
-      // 3) Snow depth (weight 25)
-      if (typeof resort.snowCm === "number" && resort.snowCm >= 0) {
+      // 3) Snow depth + recent/forecast fresh snow bonus (weight 25)
+      const hasSnowDepth = typeof resort.snowCm === "number" && resort.snowCm >= 0;
+      if (hasSnowDepth) {
         let sPts = 4;
-        if (resort.snowCm >= 80) sPts = 25;
-        else if (resort.snowCm >= 60) sPts = 22;
-        else if (resort.snowCm >= 45) sPts = 18;
-        else if (resort.snowCm >= 30) sPts = 13;
-        else if (resort.snowCm >= 20) sPts = 8;
-        earned += sPts;
+        if (resort.snowCm >= 150) sPts = 23;
+        else if (resort.snowCm >= 110) sPts = 21;
+        else if (resort.snowCm >= 80) sPts = 19;
+        else if (resort.snowCm >= 60) sPts = 16;
+        else if (resort.snowCm >= 45) sPts = 13;
+        else if (resort.snowCm >= 30) sPts = 10;
+        else if (resort.snowCm >= 20) sPts = 7;
+
+        const w = resort.weather;
+        const past2d = (w && typeof w.snowfallPast2dCm === "number") ? w.snowfallPast2dCm : 0;
+        const next2d = (w && typeof w.snowfall2dCm === "number") ? w.snowfall2dCm : 0;
+        const freshSnow = Math.max(past2d, next2d);
+        let freshBonus = 0;
+        if (freshSnow >= 20) freshBonus = 3;
+        else if (freshSnow >= 10) freshBonus = 2;
+        else if (freshSnow >= 5) freshBonus = 1;
+
+        earned += Math.min(25, sPts + freshBonus);
         maxWeight += 25;
         parts.push(`積雪${resort.snowCm}cm`);
       } else {
         missing.push("積雪");
       }
 
-      // 4) Distance (weight 10) & Course width (weight 5) -> combined 15pt when both available
+      // 4) Operating lifts count (weight 15)
+      const hasOpenLifts = typeof resort.openLifts === "number" && resort.openLifts > 0;
+      if (hasOpenLifts) {
+        let lPts = 4.5;
+        if (resort.openLifts >= 10) lPts = 15;
+        else if (resort.openLifts >= 8) lPts = 14;
+        else if (resort.openLifts >= 6) lPts = 12.5;
+        else if (resort.openLifts >= 4) lPts = 10.5;
+        else if (resort.openLifts >= 3) lPts = 9;
+        else if (resort.openLifts >= 2) lPts = 7;
+        earned += lPts;
+        maxWeight += 15;
+        parts.push(`リフト${resort.openLifts}基`);
+      } else {
+        missing.push("リフト数");
+      }
+
+      // 5) Distance (weight 7) & Course width (weight 3) -> combined 10pt when both available
       if (typeof resort.distanceM === "number" && resort.distanceM > 0) {
-        let dPts = 2.5;
-        if (resort.distanceM >= 2500) dPts = 10;
-        else if (resort.distanceM >= 1500) dPts = 9;
-        else if (resort.distanceM >= 1000) dPts = 7.5;
-        else if (resort.distanceM >= 600) dPts = 5.5;
-        else if (resort.distanceM >= 400) dPts = 4;
+        let dPts = 1.5;
+        if (resort.distanceM >= 3000) dPts = 7;
+        else if (resort.distanceM >= 2000) dPts = 6;
+        else if (resort.distanceM >= 1200) dPts = 5;
+        else if (resort.distanceM >= 700) dPts = 3.5;
+        else if (resort.distanceM >= 400) dPts = 2.5;
         earned += dPts;
-        maxWeight += 10;
+        maxWeight += 7;
         const distLabel = resort.distanceM >= 1000
           ? `距離${(resort.distanceM / 1000).toFixed(1).replace(/\.0$/, "")}km`
           : `距離${resort.distanceM}m`;
@@ -3586,28 +3641,27 @@
 
       const widthM = parseCourseWidthMeters(resort.courseWidth);
       if (widthM > 0) {
-        let wPts = 2.5;
-        if (widthM >= 50) wPts = 5;
-        else if (widthM >= 30) wPts = 4;
-        else if (widthM >= 20) wPts = 3;
-        else if (widthM >= 12) wPts = 2;
+        let wPts = 1.2;
+        if (widthM >= 50) wPts = 3;
+        else if (widthM >= 30) wPts = 2.4;
+        else if (widthM >= 20) wPts = 1.8;
         earned += wPts;
-        maxWeight += 5;
+        maxWeight += 3;
         parts.push(`幅${Math.round(widthM)}m`);
       } else {
         missing.push("コース幅");
       }
 
-      if (maxWeight === 0) {
+      if (maxWeight === 0 || (!hasOpenCount && !hasOpenLifts && !hasSnowDepth)) {
         return {
           score: null,
           sortScore: 0.5,
           maxWeight: 0,
           tier: "unknown",
-          label: "算出不可（データ未発表）",
+          label: "算出不可（主要データ未発表）",
           shortLabel: "データ未発表",
-          breakdown: "一部開放（詳細データ未発表）",
-          provisionalNote: "開放本数・積雪・距離未発表のため算出不可",
+          breakdown: parts.length > 0 ? parts.join(" / ") : "一部開放（詳細データ未発表）",
+          provisionalNote: "開放本数・積雪・リフト未発表のため算出不可",
           cautions: reasons,
           penalty,
           isProvisional: true
@@ -3615,9 +3669,15 @@
       }
 
       const rawNormalized = (earned / maxWeight) * 100;
-      const baseScore = (!hasOpenCount && resort.status === "partial")
-        ? Math.round(20 + rawNormalized * 0.45)
-        : Math.round(rawNormalized);
+      let baseScore;
+      if (!hasOpenCount && !hasOpenLifts && resort.status === "partial") {
+        baseScore = Math.round(25 + rawNormalized * 0.45);
+      } else if (maxWeight < 65) {
+        const confidence = maxWeight / 65;
+        baseScore = Math.round(rawNormalized * confidence + 55 * (1 - confidence));
+      } else {
+        baseScore = Math.round(rawNormalized);
+      }
       const finalScore = Math.max(0, Math.min(100, baseScore - penalty));
       const tier = finalScore >= 70 ? "high" : finalScore >= 40 ? "mid" : "low";
       const isProvisional = missing.length > 0;
@@ -3908,7 +3968,9 @@
         lines.push("");
         lines.push(`■ ${r.name}（${r.pref}・${r.subArea}）`);
         lines.push(`・状況：${statusLine}`);
-        lines.push(`・積雪 / コース：${r.snowDepth} ／ ${r.courses}`);
+        const liftsDisplay = getDisplayLifts(r);
+        const liftsPart = liftsDisplay !== UNCONFIRMED ? ` ／ リフト：${liftsDisplay}` : "";
+        lines.push(`・積雪 / コース：${r.snowDepth} ／ ${r.courses}${liftsPart}`);
         const todayW = getTodayWeatherDay(r.weather);
         if (todayW) {
           const wMeta = getWmoWeatherMeta(todayW.weatherCode);
@@ -4597,6 +4659,8 @@
       }).join("");
 
       const snowCells = selected.map((r) => `<td><strong>${renderValue(r.snowDepth)}</strong></td>`).join("");
+      const coursesCells = selected.map((r) => `<td>${escapeHtml(r.courses)}</td>`).join("");
+      const liftsCells = selected.map((r) => `<td>${renderValue(getDisplayLifts(r))}</td>`).join("");
       const weatherCells = selected.map((r) => {
         const forecastHtml = renderWeatherForecastBox(r);
         if (!forecastHtml) {
@@ -4646,6 +4710,8 @@
           <tbody>
             <tr><th>スキー場</th>${headCells}</tr>
             <tr><th>積雪量</th>${snowCells}</tr>
+            <tr><th>コース数</th>${coursesCells}</tr>
+            <tr><th>運行リフト</th>${liftsCells}</tr>
             <tr><th>天気・降雪推移</th>${weatherCells}</tr>
             <tr><th>滑走満足度目安</th>${gaugeCells}</tr>
             <tr><th>滑走可能距離</th>${distCells}</tr>
@@ -4751,6 +4817,10 @@
           const isCompared = state.compareIds.includes(r.id);
           const isCardOpen = state.expandedCardIds.has(r.id);
           const sat = getSatisfactionInfo(r);
+          const liftsDisplay = getDisplayLifts(r);
+          const liftsSubHtml = liftsDisplay !== UNCONFIRMED
+            ? `<div class="metric-sub">運行リフト：${escapeHtml(liftsDisplay)}</div>`
+            : "";
           const snowClass = r.snowDepth === UNCONFIRMED ? "metric-value is-unconfirmed" : "metric-value";
 
           const tourHtml = r.tourTags
@@ -4795,6 +4865,7 @@
                   <div class="metric-box">
                     <span class="metric-label">コース数</span>
                     <div class="metric-value">${escapeHtml(r.courses)}</div>
+                    ${liftsSubHtml}
                   </div>
                 </div>
 
@@ -4819,6 +4890,10 @@
                   <div class="card-details-body">
                     ${renderWeatherForecastBox(r)}
                     <dl class="detail-list">
+                      <div class="detail-row">
+                        <dt>運行リフト</dt>
+                        <dd>${renderValue(liftsDisplay)}</dd>
+                      </div>
                       <div class="detail-row">
                         <dt>滑走可能距離</dt>
                         <dd>${renderValue(r.distance)}</dd>
@@ -4894,6 +4969,7 @@
                       <h3 class="table-detail-heading">滑走詳細・コンディションメモ</h3>
                       <div class="table-detail-specs">
                         <span><span class="table-detail-spec-label">コース数：</span>${escapeHtml(r.courses)}</span>
+                        <span><span class="table-detail-spec-label">運行リフト：</span>${renderValue(getDisplayLifts(r))}</span>
                         <span><span class="table-detail-spec-label">滑走可能距離：</span>${renderValue(r.distance)}</span>
                         <span><span class="table-detail-spec-label">コース幅：</span>${renderValue(r.courseWidth)}</span>
                       </div>
